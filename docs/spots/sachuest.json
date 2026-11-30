@@ -2,12 +2,12 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 10h30 (6:51 AM)",
+    "note": "Sunrise in 1h33 (6:51 AM)",
     "status": "night",
-    "sunrise_local": "6:49 AM",
+    "sunrise_local": "6:51 AM",
     "sunset_local": "4:16 PM"
   },
-  "fetched_at": "2026-11-30T01:20:44.124594+00:00",
+  "fetched_at": "2026-11-30T10:17:45.407228+00:00",
   "forecast": {
     "all_windows_120h": [
       {
@@ -18,7 +18,7 @@
         "peak_face_ft": 2.4,
         "peak_period_s": 7.7,
         "peak_swell_ft": 3.7,
-        "peak_wind_kt": 11.5,
+        "peak_wind_kt": 10.0,
         "score": 42.84,
         "start_local": "2026-12-01T06:00:00-05:00",
         "start_utc": "2026-12-01T11:00:00+00:00",
@@ -36,7 +36,7 @@
       "peak_face_ft": 2.4,
       "peak_period_s": 7.7,
       "peak_swell_ft": 3.7,
-      "peak_wind_kt": 11.5,
+      "peak_wind_kt": 10.0,
       "score": 42.84,
       "start_local": "2026-12-01T06:00:00-05:00",
       "start_utc": "2026-12-01T11:00:00+00:00",
@@ -45,27 +45,28 @@
     }
   },
   "now": {
-    "face_ft": 1.4,
+    "face_ft": 0.8,
     "is_good": false,
-    "model_hour_utc": "2026-11-30T01:00:00+00:00",
-    "period_s": 6.5,
+    "model_hour_utc": "2026-11-30T10:00:00+00:00",
+    "period_s": 6.0,
     "reasons": [
-      "WVHT 2.6 < 3.0ft",
-      "DPD 6.5 < 7.0s"
+      "WVHT 1.5 < 3.0ft",
+      "DPD 6.05 < 7.0s",
+      "wind 17.5kt @ 166\u00b0 (need \u226415.0kt or offshore \u226425.0kt)"
     ],
     "skill": {
-      "emoji": "\ud83c\udf0a",
-      "label": "Mushy fun",
-      "level": "marginal",
-      "note": "1.4ft @ 6s \u2014 small and forgiving. Good for practicing pop-ups."
+      "emoji": "\ud83e\udd71",
+      "label": "Flat",
+      "level": "flat",
+      "note": "~0.8ft face. Nothing to ride. Coffee instead."
     },
     "swell_dir": "SSW",
-    "swell_dir_deg": 192,
-    "swell_ft": 2.6,
+    "swell_dir_deg": 198,
+    "swell_ft": 1.5,
     "tier": null,
-    "wind_dir": "SW",
-    "wind_dir_deg": 228,
-    "wind_speed_kt": 7.5
+    "wind_dir": "SSE",
+    "wind_dir_deg": 166,
+    "wind_speed_kt": 17.5
   },
   "spot": {
     "lat": 41.4824,
