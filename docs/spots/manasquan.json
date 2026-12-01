@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\ud83c\udf19",
-    "label": "Dark",
-    "note": "Sunrise in 12h27 (6:59 AM)",
-    "status": "night",
-    "sunrise_local": "6:58 AM",
+    "emoji": "\ud83c\udf05",
+    "label": "Dawn patrol",
+    "note": "Sunrise was 15 min ago \u2014 golden hour",
+    "status": "dawn",
+    "sunrise_local": "6:59 AM",
     "sunset_local": "4:31 PM"
   },
-  "fetched_at": "2026-11-30T23:31:54.337061+00:00",
+  "fetched_at": "2026-12-01T12:13:52.769231+00:00",
   "forecast": {
     "all_windows_120h": [],
     "lat": 40.125,
@@ -15,26 +15,26 @@
     "next_window": null
   },
   "now": {
-    "face_ft": 1.8,
+    "face_ft": 1.2,
     "is_good": false,
-    "model_hour_utc": "2026-11-30T23:00:00+00:00",
-    "period_s": 6.8,
+    "model_hour_utc": "2026-12-01T12:00:00+00:00",
+    "period_s": 7.4,
     "reasons": [
-      "DPD 6.85 < 7.0s"
+      "WVHT 1.9 < 3.0ft"
     ],
     "skill": {
-      "emoji": "\ud83d\ude24",
-      "label": "You're gonna get worked",
-      "level": "worked",
-      "note": "1.8ft @ 7s \u2014 short-period windswell. Expect a beating on the paddle-out."
+      "emoji": "\ud83c\udf0a",
+      "label": "Mushy fun",
+      "level": "marginal",
+      "note": "1.2ft @ 7s \u2014 small and forgiving. Good for practicing pop-ups."
     },
     "swell_dir": "SSE",
-    "swell_dir_deg": 165,
-    "swell_ft": 3.2,
+    "swell_dir_deg": 162,
+    "swell_ft": 1.9,
     "tier": null,
-    "wind_dir": "NW",
-    "wind_dir_deg": 315,
-    "wind_speed_kt": 12.8
+    "wind_dir": "WNW",
+    "wind_dir_deg": 302,
+    "wind_speed_kt": 7.7
   },
   "spot": {
     "lat": 40.1018,
