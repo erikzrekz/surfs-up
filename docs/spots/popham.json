@@ -1,72 +1,7 @@
 {
-  "daylight": {
-    "emoji": "\ud83c\udf19",
-    "label": "Dark",
-    "note": "Sunrise in 8h25 (6:58 AM)",
-    "status": "night",
-    "sunrise_local": "6:57 AM",
-    "sunset_local": "4:02 PM"
-  },
-  "fetched_at": "2026-12-06T03:32:56.583186+00:00",
-  "forecast": {
-    "all_windows_120h": [
-      {
-        "duration_h": 7,
-        "end_local": "2026-12-08T13:00:00-05:00",
-        "end_utc": "2026-12-08T18:00:00+00:00",
-        "id": "1ef71e510987",
-        "peak_face_ft": 2.6,
-        "peak_period_s": 7.9,
-        "peak_swell_ft": 4.0,
-        "peak_wind_kt": 3.5,
-        "score": 67.47,
-        "start_local": "2026-12-08T06:00:00-05:00",
-        "start_utc": "2026-12-08T11:00:00+00:00",
-        "tier": "groundswell",
-        "wind_dir": "WNW"
-      }
-    ],
-    "lat": 43.708336,
-    "lon": -69.79166,
-    "next_window": {
-      "duration_h": 7,
-      "end_local": "2026-12-08T13:00:00-05:00",
-      "end_utc": "2026-12-08T18:00:00+00:00",
-      "id": "1ef71e510987",
-      "peak_face_ft": 2.6,
-      "peak_period_s": 7.9,
-      "peak_swell_ft": 4.0,
-      "peak_wind_kt": 3.5,
-      "score": 67.47,
-      "start_local": "2026-12-08T06:00:00-05:00",
-      "start_utc": "2026-12-08T11:00:00+00:00",
-      "tier": "groundswell",
-      "wind_dir": "WNW"
-    }
-  },
-  "now": {
-    "face_ft": 1.2,
-    "is_good": false,
-    "model_hour_utc": "2026-12-06T03:00:00+00:00",
-    "period_s": 5.3,
-    "reasons": [
-      "WVHT 2.6 < 3.0ft",
-      "DPD 5.35 < 7.0s"
-    ],
-    "skill": {
-      "emoji": "\ud83c\udf0a",
-      "label": "Mushy fun",
-      "level": "marginal",
-      "note": "1.2ft @ 5s \u2014 small and forgiving. Good for practicing pop-ups."
-    },
-    "swell_dir": "SE",
-    "swell_dir_deg": 139,
-    "swell_ft": 2.6,
-    "tier": null,
-    "wind_dir": "N",
-    "wind_dir_deg": 358,
-    "wind_speed_kt": 11.3
-  },
+  "fetched_at": "2026-12-06T12:38:49.445212+00:00",
+  "forecast": null,
+  "now": null,
   "spot": {
     "lat": 43.7378,
     "lon": -69.7872,
