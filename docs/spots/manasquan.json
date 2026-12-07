@@ -1,27 +1,57 @@
 {
   "daylight": {
-    "emoji": "\ud83c\udf07",
-    "label": "Last light",
-    "note": "Sunset in 33 min \u2014 burn-rate session",
-    "status": "dusk",
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 9h43 (7:04 AM)",
+    "status": "night",
     "sunrise_local": "7:04 AM",
     "sunset_local": "4:30 PM"
   },
-  "fetched_at": "2026-12-06T20:56:41.241459+00:00",
+  "fetched_at": "2026-12-07T02:21:01.251600+00:00",
   "forecast": {
-    "all_windows_120h": [],
+    "all_windows_120h": [
+      {
+        "duration_h": 3,
+        "end_local": "2026-12-07T19:00:00-05:00",
+        "end_utc": "2026-12-08T00:00:00+00:00",
+        "id": "2f80060f1c44",
+        "peak_face_ft": 2.4,
+        "peak_period_s": 7.0,
+        "peak_swell_ft": 4.1,
+        "peak_wind_kt": 16.5,
+        "score": 26.65,
+        "start_local": "2026-12-07T16:00:00-05:00",
+        "start_utc": "2026-12-07T21:00:00+00:00",
+        "tier": "groundswell",
+        "wind_dir": "WNW"
+      }
+    ],
     "lat": 40.125,
     "lon": -73.87499,
-    "next_window": null
+    "next_window": {
+      "duration_h": 3,
+      "end_local": "2026-12-07T19:00:00-05:00",
+      "end_utc": "2026-12-08T00:00:00+00:00",
+      "id": "2f80060f1c44",
+      "peak_face_ft": 2.4,
+      "peak_period_s": 7.0,
+      "peak_swell_ft": 4.1,
+      "peak_wind_kt": 16.5,
+      "score": 26.65,
+      "start_local": "2026-12-07T16:00:00-05:00",
+      "start_utc": "2026-12-07T21:00:00+00:00",
+      "tier": "groundswell",
+      "wind_dir": "WNW"
+    }
   },
   "now": {
     "face_ft": 1.1,
     "is_good": false,
-    "model_hour_utc": "2026-12-06T20:00:00+00:00",
-    "period_s": 4.7,
+    "model_hour_utc": "2026-12-07T02:00:00+00:00",
+    "period_s": 5.0,
     "reasons": [
-      "WVHT 2.4 < 3.0ft",
-      "DPD 4.7 < 7.0s"
+      "WVHT 2.5 < 3.0ft",
+      "DPD 5.05 < 7.0s"
     ],
     "skill": {
       "emoji": "\ud83c\udf0a",
@@ -30,12 +60,12 @@
       "note": "1.1ft @ 5s \u2014 small and forgiving. Good for practicing pop-ups."
     },
     "swell_dir": "ENE",
-    "swell_dir_deg": 63,
-    "swell_ft": 2.4,
+    "swell_dir_deg": 72,
+    "swell_ft": 2.5,
     "tier": null,
-    "wind_dir": "E",
-    "wind_dir_deg": 100,
-    "wind_speed_kt": 13.9
+    "wind_dir": "SE",
+    "wind_dir_deg": 125,
+    "wind_speed_kt": 14.7
   },
   "spot": {
     "lat": 40.1018,
