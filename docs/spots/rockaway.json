@@ -1,41 +1,7 @@
 {
-  "daylight": {
-    "emoji": "\ud83c\udf05",
-    "label": "Dawn patrol",
-    "note": "Sunrise was 4 min ago \u2014 golden hour",
-    "status": "dawn",
-    "sunrise_local": "7:06 AM",
-    "sunset_local": "4:27 PM"
-  },
-  "fetched_at": "2026-12-08T12:09:36.284372+00:00",
-  "forecast": {
-    "all_windows_120h": [],
-    "lat": 40.541664,
-    "lon": -73.87499,
-    "next_window": null
-  },
-  "now": {
-    "face_ft": 1.1,
-    "is_good": false,
-    "model_hour_utc": "2026-12-08T12:00:00+00:00",
-    "period_s": 9.6,
-    "reasons": [
-      "WVHT 1.4 < 3.0ft"
-    ],
-    "skill": {
-      "emoji": "\ud83c\udf0a",
-      "label": "Mushy fun",
-      "level": "marginal",
-      "note": "1.1ft @ 10s \u2014 small and forgiving. Good for practicing pop-ups."
-    },
-    "swell_dir": "E",
-    "swell_dir_deg": 101,
-    "swell_ft": 1.4,
-    "tier": null,
-    "wind_dir": "WNW",
-    "wind_dir_deg": 288,
-    "wind_speed_kt": 10.5
-  },
+  "fetched_at": "2026-12-08T23:32:55.385044+00:00",
+  "forecast": null,
+  "now": null,
   "spot": {
     "lat": 40.5817,
     "lon": -73.8358,
