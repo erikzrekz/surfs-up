@@ -2,12 +2,12 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 5 min (7:00 AM)",
+    "note": "Sunrise in 10h37 (7:01 AM)",
     "status": "night",
     "sunrise_local": "7:00 AM",
     "sunset_local": "4:07 PM"
   },
-  "fetched_at": "2026-12-07T11:55:06.109370+00:00",
+  "fetched_at": "2026-12-08T01:24:04.907362+00:00",
   "forecast": {
     "all_windows_120h": [],
     "lat": 43.125,
@@ -15,28 +15,26 @@
     "next_window": null
   },
   "now": {
-    "face_ft": 1.0,
+    "face_ft": 1.9,
     "is_good": false,
-    "model_hour_utc": "2026-12-07T11:00:00+00:00",
-    "period_s": 5.5,
+    "model_hour_utc": "2026-12-08T01:00:00+00:00",
+    "period_s": 6.5,
     "reasons": [
-      "WVHT 2.2 < 3.0ft",
-      "DPD 5.5 < 7.0s",
-      "wind 22.9kt @ 148\u00b0 (need \u226415.0kt or offshore \u226425.0kt)"
+      "DPD 6.45 < 7.0s"
     ],
     "skill": {
-      "emoji": "\ud83d\udca8",
-      "label": "Blown out",
-      "level": "marginal",
-      "note": "Wind 23kt \u2014 surface will be choppy. Small and messy."
+      "emoji": "\ud83d\ude24",
+      "label": "You're gonna get worked",
+      "level": "worked",
+      "note": "1.9ft @ 6s \u2014 short-period windswell. Expect a beating on the paddle-out."
     },
-    "swell_dir": "E",
-    "swell_dir_deg": 90,
-    "swell_ft": 2.2,
+    "swell_dir": "SE",
+    "swell_dir_deg": 136,
+    "swell_ft": 3.6,
     "tier": null,
-    "wind_dir": "SSE",
-    "wind_dir_deg": 148,
-    "wind_speed_kt": 22.9
+    "wind_dir": "W",
+    "wind_dir_deg": 280,
+    "wind_speed_kt": 13.1
   },
   "spot": {
     "lat": 43.145,
