@@ -2,12 +2,12 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 12h42 (7:00 AM)",
+    "note": "Sunrise in 34 min (7:00 AM)",
     "status": "night",
     "sunrise_local": "7:00 AM",
     "sunset_local": "4:16 PM"
   },
-  "fetched_at": "2026-12-09T23:18:24.523355+00:00",
+  "fetched_at": "2026-12-10T11:25:54.496541+00:00",
   "forecast": {
     "all_windows_72h": [],
     "lat": 41.291664,
@@ -15,31 +15,32 @@
     "next_window": null
   },
   "nowcast": {
-    "apd_s": 4.6,
-    "dpd_s": 6.0,
-    "face_ft": 1.6,
+    "apd_s": 3.9,
+    "dpd_s": 5.0,
+    "face_ft": 0.9,
     "is_good": false,
-    "observed_at": "2026-12-09T23:15:33+00:00",
+    "observed_at": "2026-12-10T11:15:38+00:00",
     "reasons": [
-      "DPD 6.0 < 7.0s"
+      "WVHT 2.0 < 3.0ft",
+      "DPD 5.0 < 7.0s"
     ],
     "skill": {
-      "emoji": "\ud83c\udf0a",
-      "label": "Mushy fun",
-      "level": "marginal",
-      "note": "1.6ft @ 6s \u2014 small and forgiving. Good for practicing pop-ups."
+      "emoji": "\ud83e\udd71",
+      "label": "Flat",
+      "level": "flat",
+      "note": "~0.9ft face. Nothing to ride. Coffee instead."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
-    "swell_dir": "SW",
-    "swell_dir_deg": 222.0,
+    "swell_dir": "SSW",
+    "swell_dir_deg": 208.0,
     "tier": null,
-    "wind_dir": "NNW",
-    "wind_dir_deg": 332,
+    "wind_dir": "NE",
+    "wind_dir_deg": 46,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 8.4,
-    "wvht_ft": 3.3
+    "wind_speed_kt": 9.0,
+    "wvht_ft": 2.0
   },
   "thresholds": {
     "clean_dpd_s": 5.0,
