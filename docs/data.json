@@ -2,12 +2,12 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 34 min (7:00 AM)",
+    "note": "Sunrise in 7h25 (7:01 AM)",
     "status": "night",
     "sunrise_local": "7:00 AM",
     "sunset_local": "4:16 PM"
   },
-  "fetched_at": "2026-12-10T11:25:54.496541+00:00",
+  "fetched_at": "2026-12-11T04:36:01.534521+00:00",
   "forecast": {
     "all_windows_72h": [],
     "lat": 41.291664,
@@ -17,30 +17,29 @@
   "nowcast": {
     "apd_s": 3.9,
     "dpd_s": 5.0,
-    "face_ft": 0.9,
+    "face_ft": 1.8,
     "is_good": false,
-    "observed_at": "2026-12-10T11:15:38+00:00",
+    "observed_at": "2026-12-11T04:15:35+00:00",
     "reasons": [
-      "WVHT 2.0 < 3.0ft",
       "DPD 5.0 < 7.0s"
     ],
     "skill": {
-      "emoji": "\ud83e\udd71",
-      "label": "Flat",
-      "level": "flat",
-      "note": "~0.9ft face. Nothing to ride. Coffee instead."
+      "emoji": "\ud83d\ude24",
+      "label": "You're gonna get worked",
+      "level": "worked",
+      "note": "1.8ft @ 5s \u2014 short-period windswell. Expect a beating on the paddle-out."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
-    "swell_dir": "SSW",
-    "swell_dir_deg": 208.0,
+    "swell_dir": "ESE",
+    "swell_dir_deg": 121.0,
     "tier": null,
     "wind_dir": "NE",
-    "wind_dir_deg": 46,
+    "wind_dir_deg": 40,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 9.0,
-    "wvht_ft": 2.0
+    "wind_speed_kt": 17.8,
+    "wvht_ft": 3.9
   },
   "thresholds": {
     "clean_dpd_s": 5.0,
