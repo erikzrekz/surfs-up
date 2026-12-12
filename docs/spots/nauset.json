@@ -2,70 +2,39 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 14h29 (6:57 AM)",
+    "note": "Sunrise in 32 min (6:57 AM)",
     "status": "night",
     "sunrise_local": "6:57 AM",
     "sunset_local": "4:09 PM"
   },
-  "fetched_at": "2026-12-11T21:27:47.195159+00:00",
+  "fetched_at": "2026-12-12T11:24:38.526440+00:00",
   "forecast": {
-    "all_windows_120h": [
-      {
-        "duration_h": 3,
-        "end_local": "2026-12-15T19:00:00-05:00",
-        "end_utc": "2026-12-16T00:00:00+00:00",
-        "id": "2e1f7005c453",
-        "peak_face_ft": 2.0,
-        "peak_period_s": 8.2,
-        "peak_swell_ft": 3.0,
-        "peak_wind_kt": 13.2,
-        "score": 22.14,
-        "start_local": "2026-12-15T16:00:00-05:00",
-        "start_utc": "2026-12-15T21:00:00+00:00",
-        "tier": "groundswell",
-        "wind_dir": "SW"
-      }
-    ],
+    "all_windows_120h": [],
     "lat": 41.791664,
     "lon": -69.95833,
-    "next_window": {
-      "duration_h": 3,
-      "end_local": "2026-12-15T19:00:00-05:00",
-      "end_utc": "2026-12-16T00:00:00+00:00",
-      "id": "2e1f7005c453",
-      "peak_face_ft": 2.0,
-      "peak_period_s": 8.2,
-      "peak_swell_ft": 3.0,
-      "peak_wind_kt": 13.2,
-      "score": 22.14,
-      "start_local": "2026-12-15T16:00:00-05:00",
-      "start_utc": "2026-12-15T21:00:00+00:00",
-      "tier": "groundswell",
-      "wind_dir": "SW"
-    }
+    "next_window": null
   },
   "now": {
-    "face_ft": 1.2,
+    "face_ft": 1.5,
     "is_good": false,
-    "model_hour_utc": "2026-12-11T21:00:00+00:00",
-    "period_s": 6.2,
+    "model_hour_utc": "2026-12-12T11:00:00+00:00",
+    "period_s": 7.3,
     "reasons": [
-      "WVHT 2.4 < 3.0ft",
-      "DPD 6.2 < 7.0s"
+      "WVHT 2.4 < 3.0ft"
     ],
     "skill": {
-      "emoji": "\ud83c\udf0a",
-      "label": "Mushy fun",
-      "level": "marginal",
-      "note": "1.2ft @ 6s \u2014 small and forgiving. Good for practicing pop-ups."
+      "emoji": "\ud83e\udd19",
+      "label": "This is your wave",
+      "level": "manageable",
+      "note": "1.5ft @ 7s, wind 10kt. Clean enough, sized right \u2014 go."
     },
-    "swell_dir": "E",
-    "swell_dir_deg": 93,
+    "swell_dir": "ENE",
+    "swell_dir_deg": 75,
     "swell_ft": 2.4,
     "tier": null,
-    "wind_dir": "NNW",
-    "wind_dir_deg": 333,
-    "wind_speed_kt": 8.9
+    "wind_dir": "NW",
+    "wind_dir_deg": 316,
+    "wind_speed_kt": 10.4
   },
   "spot": {
     "lat": 41.7902,
