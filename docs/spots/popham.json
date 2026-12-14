@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\u2600\ufe0f",
-    "label": "Daylight",
-    "note": "Sunset 4:02 PM",
-    "status": "day",
-    "sunrise_local": "7:04 AM",
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 4h53 (7:05 AM)",
+    "status": "night",
+    "sunrise_local": "7:05 AM",
     "sunset_local": "4:02 PM"
   },
-  "fetched_at": "2026-12-13T17:42:31.229924+00:00",
+  "fetched_at": "2026-12-14T07:12:21.568051+00:00",
   "forecast": {
     "all_windows_120h": [
       {
@@ -15,11 +15,11 @@
         "end_local": "2026-12-15T19:00:00-05:00",
         "end_utc": "2026-12-16T00:00:00+00:00",
         "id": "169e29f93861",
-        "peak_face_ft": 6.1,
-        "peak_period_s": 8.2,
+        "peak_face_ft": 6.2,
+        "peak_period_s": 8.3,
         "peak_swell_ft": 8.9,
-        "peak_wind_kt": 9.1,
-        "score": 178.43,
+        "peak_wind_kt": 9.5,
+        "score": 180.36,
         "start_local": "2026-12-15T11:00:00-05:00",
         "start_utc": "2026-12-15T16:00:00+00:00",
         "tier": "groundswell",
@@ -30,11 +30,11 @@
         "end_local": "2026-12-16T19:00:00-05:00",
         "end_utc": "2026-12-17T00:00:00+00:00",
         "id": "f53aa4f8f858",
-        "peak_face_ft": 5.4,
-        "peak_period_s": 8.7,
-        "peak_swell_ft": 7.4,
-        "peak_wind_kt": 15.2,
-        "score": 255.61,
+        "peak_face_ft": 5.5,
+        "peak_period_s": 8.5,
+        "peak_swell_ft": 7.7,
+        "peak_wind_kt": 13.8,
+        "score": 258.57,
         "start_local": "2026-12-16T06:00:00-05:00",
         "start_utc": "2026-12-16T11:00:00+00:00",
         "tier": "groundswell",
@@ -46,12 +46,27 @@
         "end_utc": "2026-12-18T00:00:00+00:00",
         "id": "9d140a3e10e2",
         "peak_face_ft": 4.1,
-        "peak_period_s": 9.2,
+        "peak_period_s": 9.0,
         "peak_swell_ft": 5.4,
-        "peak_wind_kt": 12.6,
-        "score": 195.08,
+        "peak_wind_kt": 11.6,
+        "score": 191.88,
         "start_local": "2026-12-17T06:00:00-05:00",
         "start_utc": "2026-12-17T11:00:00+00:00",
+        "tier": "groundswell",
+        "wind_dir": "NW"
+      },
+      {
+        "duration_h": 13,
+        "end_local": "2026-12-18T19:00:00-05:00",
+        "end_utc": "2026-12-19T00:00:00+00:00",
+        "id": "a107caa1d10f",
+        "peak_face_ft": 2.6,
+        "peak_period_s": 8.4,
+        "peak_swell_ft": 3.7,
+        "peak_wind_kt": 4.7,
+        "score": 122.3,
+        "start_local": "2026-12-18T06:00:00-05:00",
+        "start_utc": "2026-12-18T11:00:00+00:00",
         "tier": "groundswell",
         "wind_dir": "WNW"
       }
@@ -63,11 +78,11 @@
       "end_local": "2026-12-15T19:00:00-05:00",
       "end_utc": "2026-12-16T00:00:00+00:00",
       "id": "169e29f93861",
-      "peak_face_ft": 6.1,
-      "peak_period_s": 8.2,
+      "peak_face_ft": 6.2,
+      "peak_period_s": 8.3,
       "peak_swell_ft": 8.9,
-      "peak_wind_kt": 9.1,
-      "score": 178.43,
+      "peak_wind_kt": 9.5,
+      "score": 180.36,
       "start_local": "2026-12-15T11:00:00-05:00",
       "start_utc": "2026-12-15T16:00:00+00:00",
       "tier": "groundswell",
@@ -75,26 +90,27 @@
     }
   },
   "now": {
-    "face_ft": 0.7,
+    "face_ft": 0.5,
     "is_good": false,
-    "model_hour_utc": "2026-12-13T17:00:00+00:00",
-    "period_s": 8.1,
+    "model_hour_utc": "2026-12-14T07:00:00+00:00",
+    "period_s": 4.2,
     "reasons": [
-      "WVHT 1.0 < 3.0ft"
+      "WVHT 1.2 < 3.0ft",
+      "DPD 4.2 < 7.0s"
     ],
     "skill": {
       "emoji": "\ud83e\udd71",
       "label": "Flat",
       "level": "flat",
-      "note": "~0.7ft face. Nothing to ride. Coffee instead."
+      "note": "~0.5ft face. Nothing to ride. Coffee instead."
     },
-    "swell_dir": "S",
-    "swell_dir_deg": 170,
-    "swell_ft": 1.0,
+    "swell_dir": "SSE",
+    "swell_dir_deg": 154,
+    "swell_ft": 1.2,
     "tier": null,
-    "wind_dir": "SSE",
-    "wind_dir_deg": 164,
-    "wind_speed_kt": 7.0
+    "wind_dir": "SSW",
+    "wind_dir_deg": 195,
+    "wind_speed_kt": 10.3
   },
   "spot": {
     "lat": 43.7378,
