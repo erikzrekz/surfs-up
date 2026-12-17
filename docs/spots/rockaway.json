@@ -2,12 +2,12 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 10h42 (7:13 AM)",
+    "note": "Sunrise in 4h26 (7:13 AM)",
     "status": "night",
-    "sunrise_local": "7:12 AM",
+    "sunrise_local": "7:13 AM",
     "sunset_local": "4:29 PM"
   },
-  "fetched_at": "2026-12-17T01:31:18.319898+00:00",
+  "fetched_at": "2026-12-17T07:46:59.911950+00:00",
   "forecast": {
     "all_windows_120h": [],
     "lat": 40.541664,
@@ -15,24 +15,26 @@
     "next_window": null
   },
   "now": {
-    "face_ft": 2.2,
-    "is_good": true,
-    "model_hour_utc": "2026-12-17T01:00:00+00:00",
-    "period_s": 8.3,
-    "reasons": [],
+    "face_ft": 1.8,
+    "is_good": false,
+    "model_hour_utc": "2026-12-17T07:00:00+00:00",
+    "period_s": 9.1,
+    "reasons": [
+      "WVHT 2.4 < 3.0ft"
+    ],
     "skill": {
-      "emoji": "\ud83d\udca8",
-      "label": "Blown out",
+      "emoji": "\ud83c\udf0a",
+      "label": "Mushy fun",
       "level": "marginal",
-      "note": "Wind 21kt \u2014 surface will be choppy. Small and messy."
+      "note": "1.8ft @ 9s \u2014 small and forgiving. Good for practicing pop-ups."
     },
     "swell_dir": "SE",
-    "swell_dir_deg": 143,
-    "swell_ft": 3.2,
-    "tier": "groundswell",
+    "swell_dir_deg": 141,
+    "swell_ft": 2.4,
+    "tier": null,
     "wind_dir": "WNW",
-    "wind_dir_deg": 289,
-    "wind_speed_kt": 20.6
+    "wind_dir_deg": 286,
+    "wind_speed_kt": 14.6
   },
   "spot": {
     "lat": 40.5817,

@@ -2,12 +2,12 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 10h37 (7:08 AM)",
+    "note": "Sunrise in 4h21 (7:08 AM)",
     "status": "night",
     "sunrise_local": "7:08 AM",
     "sunset_local": "4:08 PM"
   },
-  "fetched_at": "2026-12-17T01:31:18.319898+00:00",
+  "fetched_at": "2026-12-17T07:46:59.911950+00:00",
   "forecast": {
     "all_windows_120h": [],
     "lat": 43.125,
@@ -15,24 +15,24 @@
     "next_window": null
   },
   "now": {
-    "face_ft": 3.1,
+    "face_ft": 2.6,
     "is_good": true,
-    "model_hour_utc": "2026-12-17T01:00:00+00:00",
-    "period_s": 8.1,
+    "model_hour_utc": "2026-12-17T07:00:00+00:00",
+    "period_s": 9.6,
     "reasons": [],
     "skill": {
       "emoji": "\ud83d\udca8",
       "label": "Blown out",
       "level": "marginal",
-      "note": "Wind 19kt \u2014 surface will be choppy. Small and messy."
+      "note": "Wind 17kt \u2014 surface will be choppy. Small and messy."
     },
     "swell_dir": "SE",
-    "swell_dir_deg": 133,
-    "swell_ft": 4.6,
+    "swell_dir_deg": 137,
+    "swell_ft": 3.3,
     "tier": "groundswell",
     "wind_dir": "WNW",
-    "wind_dir_deg": 285,
-    "wind_speed_kt": 19.0
+    "wind_dir_deg": 284,
+    "wind_speed_kt": 16.7
   },
   "spot": {
     "lat": 43.145,
