@@ -1,33 +1,45 @@
 {
-  "daylight": null,
-  "fetched_at": "2026-12-16T20:17:31.033590+00:00",
-  "forecast": null,
+  "daylight": {
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 10h35 (7:06 AM)",
+    "status": "night",
+    "sunrise_local": "7:05 AM",
+    "sunset_local": "4:17 PM"
+  },
+  "fetched_at": "2026-12-17T01:31:18.319898+00:00",
+  "forecast": {
+    "all_windows_72h": [],
+    "lat": 41.291664,
+    "lon": -71.54166,
+    "next_window": null
+  },
   "nowcast": {
-    "apd_s": 7.8,
+    "apd_s": 7.3,
     "dpd_s": 11.0,
-    "face_ft": 12.7,
+    "face_ft": 14.4,
     "is_good": false,
-    "observed_at": "2026-12-16T19:50:40+00:00",
+    "observed_at": "2026-12-17T01:15:41+00:00",
     "reasons": [
-      "wind Nonekt @ None\u00b0 (need \u226415.0kt or offshore \u226425.0kt)"
+      "wind 31.2kt @ 281\u00b0 (need \u226415.0kt or offshore \u226425.0kt)"
     ],
     "skill": {
       "emoji": "\ud83e\udee0",
       "label": "Too big for you",
       "level": "out-of-range",
-      "note": "~13ft face \u2014 sit this one out and watch."
+      "note": "~14ft face \u2014 sit this one out and watch."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
-    "swell_dir": "SSE",
-    "swell_dir_deg": 168.0,
+    "swell_dir": "S",
+    "swell_dir_deg": 179.0,
     "tier": null,
-    "wind_dir": null,
-    "wind_dir_deg": null,
-    "wind_source": "44097",
-    "wind_speed_kt": null,
-    "wvht_ft": 13.8
+    "wind_dir": "W",
+    "wind_dir_deg": 281,
+    "wind_source": "open-meteo",
+    "wind_speed_kt": 31.2,
+    "wvht_ft": 15.7
   },
   "thresholds": {
     "clean_dpd_s": 5.0,
