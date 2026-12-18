@@ -7,7 +7,7 @@
     "sunrise_local": "7:13 AM",
     "sunset_local": "4:29 PM"
   },
-  "fetched_at": "2026-12-18T15:21:07.434953+00:00",
+  "fetched_at": "2026-12-18T20:35:43.091962+00:00",
   "forecast": {
     "all_windows_120h": [],
     "lat": 40.625,
@@ -17,10 +17,10 @@
   "now": {
     "face_ft": 1.4,
     "is_good": false,
-    "model_hour_utc": "2026-12-18T15:00:00+00:00",
-    "period_s": 7.5,
+    "model_hour_utc": "2026-12-18T20:00:00+00:00",
+    "period_s": 7.8,
     "reasons": [
-      "WVHT 2.3 < 3.0ft"
+      "WVHT 2.2 < 3.0ft"
     ],
     "skill": {
       "emoji": "\ud83c\udf0a",
@@ -29,12 +29,12 @@
       "note": "1.4ft @ 8s \u2014 small and forgiving. Good for practicing pop-ups."
     },
     "swell_dir": "SE",
-    "swell_dir_deg": 146,
-    "swell_ft": 2.3,
+    "swell_dir_deg": 145,
+    "swell_ft": 2.2,
     "tier": null,
-    "wind_dir": "W",
-    "wind_dir_deg": 275,
-    "wind_speed_kt": 5.9
+    "wind_dir": "WSW",
+    "wind_dir_deg": 250,
+    "wind_speed_kt": 7.1
   },
   "spot": {
     "lat": 40.586,
