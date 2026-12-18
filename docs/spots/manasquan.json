@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\ud83c\udf19",
-    "label": "Dark",
-    "note": "Sunrise in 3h35 (7:13 AM)",
-    "status": "night",
+    "emoji": "\u2600\ufe0f",
+    "label": "Daylight",
+    "note": "Sunset 4:32 PM",
+    "status": "day",
     "sunrise_local": "7:13 AM",
     "sunset_local": "4:32 PM"
   },
-  "fetched_at": "2026-12-18T08:38:11.481993+00:00",
+  "fetched_at": "2026-12-18T15:21:07.434953+00:00",
   "forecast": {
     "all_windows_120h": [],
     "lat": 40.125,
@@ -15,26 +15,26 @@
     "next_window": null
   },
   "now": {
-    "face_ft": 1.7,
+    "face_ft": 1.4,
     "is_good": false,
-    "model_hour_utc": "2026-12-18T08:00:00+00:00",
-    "period_s": 7.8,
+    "model_hour_utc": "2026-12-18T15:00:00+00:00",
+    "period_s": 7.7,
     "reasons": [
-      "WVHT 2.6 < 3.0ft"
+      "WVHT 2.2 < 3.0ft"
     ],
     "skill": {
-      "emoji": "\ud83e\udd19",
-      "label": "This is your wave",
-      "level": "manageable",
-      "note": "1.7ft @ 8s, wind 4kt. Clean enough, sized right \u2014 go."
+      "emoji": "\ud83c\udf0a",
+      "label": "Mushy fun",
+      "level": "marginal",
+      "note": "1.4ft @ 8s \u2014 small and forgiving. Good for practicing pop-ups."
     },
     "swell_dir": "SE",
-    "swell_dir_deg": 138,
-    "swell_ft": 2.6,
+    "swell_dir_deg": 140,
+    "swell_ft": 2.2,
     "tier": null,
-    "wind_dir": "WSW",
-    "wind_dir_deg": 254,
-    "wind_speed_kt": 3.8
+    "wind_dir": "WNW",
+    "wind_dir_deg": 287,
+    "wind_speed_kt": 5.8
   },
   "spot": {
     "lat": 40.1018,
