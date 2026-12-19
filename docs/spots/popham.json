@@ -1,40 +1,71 @@
 {
   "daylight": {
-    "emoji": "\ud83c\udf19",
-    "label": "Dark",
-    "note": "Sunrise in 3h40 (7:08 AM)",
-    "status": "night",
+    "emoji": "\u2600\ufe0f",
+    "label": "Daylight",
+    "note": "Sunset 4:03 PM",
+    "status": "day",
     "sunrise_local": "7:08 AM",
     "sunset_local": "4:03 PM"
   },
-  "fetched_at": "2026-12-19T08:28:22.028081+00:00",
+  "fetched_at": "2026-12-19T14:30:28.687522+00:00",
   "forecast": {
-    "all_windows_120h": [],
+    "all_windows_120h": [
+      {
+        "duration_h": 5,
+        "end_local": "2026-12-21T13:00:00-05:00",
+        "end_utc": "2026-12-21T18:00:00+00:00",
+        "id": "998822c9d200",
+        "peak_face_ft": 2.1,
+        "peak_period_s": 8.3,
+        "peak_swell_ft": 3.1,
+        "peak_wind_kt": 4.5,
+        "score": 39.84,
+        "start_local": "2026-12-21T08:00:00-05:00",
+        "start_utc": "2026-12-21T13:00:00+00:00",
+        "tier": "groundswell",
+        "wind_dir": "NW"
+      }
+    ],
     "lat": 43.708336,
     "lon": -69.79166,
-    "next_window": null
+    "next_window": {
+      "duration_h": 5,
+      "end_local": "2026-12-21T13:00:00-05:00",
+      "end_utc": "2026-12-21T18:00:00+00:00",
+      "id": "998822c9d200",
+      "peak_face_ft": 2.1,
+      "peak_period_s": 8.3,
+      "peak_swell_ft": 3.1,
+      "peak_wind_kt": 4.5,
+      "score": 39.84,
+      "start_local": "2026-12-21T08:00:00-05:00",
+      "start_utc": "2026-12-21T13:00:00+00:00",
+      "tier": "groundswell",
+      "wind_dir": "NW"
+    }
   },
   "now": {
-    "face_ft": 1.9,
+    "face_ft": 1.1,
     "is_good": false,
-    "model_hour_utc": "2026-12-19T08:00:00+00:00",
-    "period_s": 7.8,
+    "model_hour_utc": "2026-12-19T14:00:00+00:00",
+    "period_s": 6.6,
     "reasons": [
-      "WVHT 2.9 < 3.0ft"
+      "WVHT 2.0 < 3.0ft",
+      "DPD 6.6 < 7.0s"
     ],
     "skill": {
-      "emoji": "\ud83e\udd19",
-      "label": "This is your wave",
-      "level": "manageable",
-      "note": "1.9ft @ 8s, wind 5kt. Clean enough, sized right \u2014 go."
+      "emoji": "\ud83c\udf0a",
+      "label": "Mushy fun",
+      "level": "marginal",
+      "note": "1.1ft @ 7s \u2014 small and forgiving. Good for practicing pop-ups."
     },
     "swell_dir": "SE",
-    "swell_dir_deg": 144,
-    "swell_ft": 2.9,
+    "swell_dir_deg": 145,
+    "swell_ft": 2.0,
     "tier": null,
     "wind_dir": "WNW",
-    "wind_dir_deg": 289,
-    "wind_speed_kt": 5.2
+    "wind_dir_deg": 301,
+    "wind_speed_kt": 5.6
   },
   "spot": {
     "lat": 43.7378,

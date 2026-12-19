@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\ud83c\udf19",
-    "label": "Dark",
-    "note": "Sunrise in 3h39 (7:07 AM)",
-    "status": "night",
+    "emoji": "\u2600\ufe0f",
+    "label": "Daylight",
+    "note": "Sunset 4:19 PM",
+    "status": "day",
     "sunrise_local": "7:07 AM",
     "sunset_local": "4:19 PM"
   },
-  "fetched_at": "2026-12-19T08:28:22.028081+00:00",
+  "fetched_at": "2026-12-19T14:30:28.687522+00:00",
   "forecast": {
     "all_windows_72h": [],
     "lat": 41.291664,
@@ -15,31 +15,31 @@
     "next_window": null
   },
   "nowcast": {
-    "apd_s": 4.6,
-    "dpd_s": 6.0,
-    "face_ft": 1.9,
+    "apd_s": 4.1,
+    "dpd_s": 4.0,
+    "face_ft": 1.5,
     "is_good": false,
-    "observed_at": "2026-12-19T08:15:43+00:00",
+    "observed_at": "2026-12-19T14:15:42+00:00",
     "reasons": [
-      "DPD 6.0 < 7.0s"
+      "DPD 4.0 < 7.0s"
     ],
     "skill": {
-      "emoji": "\ud83d\ude24",
-      "label": "You're gonna get worked",
-      "level": "worked",
-      "note": "1.9ft @ 6s \u2014 short-period windswell. Expect a beating on the paddle-out."
+      "emoji": "\ud83c\udf0a",
+      "label": "Mushy fun",
+      "level": "marginal",
+      "note": "1.5ft @ 4s \u2014 small and forgiving. Good for practicing pop-ups."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
-    "swell_dir": "SW",
-    "swell_dir_deg": 232.0,
+    "swell_dir": "NW",
+    "swell_dir_deg": 311.0,
     "tier": null,
     "wind_dir": "NW",
-    "wind_dir_deg": 305,
+    "wind_dir_deg": 316,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 10.5,
-    "wvht_ft": 3.9
+    "wind_speed_kt": 13.0,
+    "wvht_ft": 3.3
   },
   "thresholds": {
     "clean_dpd_s": 5.0,
