@@ -2,30 +2,14 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 12h40 (7:07 AM)",
+    "note": "Sunrise in 9h37 (7:07 AM)",
     "status": "night",
     "sunrise_local": "7:06 AM",
     "sunset_local": "4:18 PM"
   },
-  "fetched_at": "2026-12-18T23:27:13.022252+00:00",
+  "fetched_at": "2026-12-19T02:29:57.210556+00:00",
   "forecast": {
-    "all_windows_120h": [
-      {
-        "duration_h": 5,
-        "end_local": "2026-12-18T11:00:00-05:00",
-        "end_utc": "2026-12-18T16:00:00+00:00",
-        "id": "52c86cfe3554",
-        "peak_face_ft": 2.0,
-        "peak_period_s": 8.1,
-        "peak_swell_ft": 3.0,
-        "peak_wind_kt": 5.2,
-        "score": 36.23,
-        "start_local": "2026-12-18T06:00:00-05:00",
-        "start_utc": "2026-12-18T11:00:00+00:00",
-        "tier": "groundswell",
-        "wind_dir": "WNW"
-      }
-    ],
+    "all_windows_120h": [],
     "lat": 41.375,
     "lon": -71.37499,
     "next_window": null
@@ -33,10 +17,10 @@
   "now": {
     "face_ft": 1.6,
     "is_good": false,
-    "model_hour_utc": "2026-12-18T23:00:00+00:00",
-    "period_s": 7.9,
+    "model_hour_utc": "2026-12-19T02:00:00+00:00",
+    "period_s": 8.5,
     "reasons": [
-      "WVHT 2.4 < 3.0ft"
+      "WVHT 2.2 < 3.0ft"
     ],
     "skill": {
       "emoji": "\ud83e\udd19",
@@ -44,13 +28,13 @@
       "level": "manageable",
       "note": "1.6ft @ 8s, wind 7kt. Clean enough, sized right \u2014 go."
     },
-    "swell_dir": "SSE",
-    "swell_dir_deg": 147,
-    "swell_ft": 2.4,
+    "swell_dir": "SE",
+    "swell_dir_deg": 139,
+    "swell_ft": 2.2,
     "tier": null,
     "wind_dir": "W",
-    "wind_dir_deg": 271,
-    "wind_speed_kt": 7.3
+    "wind_dir_deg": 275,
+    "wind_speed_kt": 6.7
   },
   "spot": {
     "lat": 41.4324,
