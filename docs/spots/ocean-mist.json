@@ -2,25 +2,55 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 12h34 (7:08 AM)",
+    "note": "Sunrise in 9h27 (7:08 AM)",
     "status": "night",
     "sunrise_local": "7:08 AM",
     "sunset_local": "4:19 PM"
   },
-  "fetched_at": "2026-12-20T23:33:51.609854+00:00",
+  "fetched_at": "2026-12-21T02:41:21.534124+00:00",
   "forecast": {
-    "all_windows_120h": [],
+    "all_windows_120h": [
+      {
+        "duration_h": 13,
+        "end_local": "2026-12-25T19:00:00-05:00",
+        "end_utc": "2026-12-26T00:00:00+00:00",
+        "id": "16b4455c75c4",
+        "peak_face_ft": 6.7,
+        "peak_period_s": 9.2,
+        "peak_swell_ft": 8.8,
+        "peak_wind_kt": 12.8,
+        "score": 320.53,
+        "start_local": "2026-12-25T06:00:00-05:00",
+        "start_utc": "2026-12-25T11:00:00+00:00",
+        "tier": "groundswell",
+        "wind_dir": "W"
+      }
+    ],
     "lat": 41.291664,
     "lon": -71.54166,
-    "next_window": null
+    "next_window": {
+      "duration_h": 13,
+      "end_local": "2026-12-25T19:00:00-05:00",
+      "end_utc": "2026-12-26T00:00:00+00:00",
+      "id": "16b4455c75c4",
+      "peak_face_ft": 6.7,
+      "peak_period_s": 9.2,
+      "peak_swell_ft": 8.8,
+      "peak_wind_kt": 12.8,
+      "score": 320.53,
+      "start_local": "2026-12-25T06:00:00-05:00",
+      "start_utc": "2026-12-25T11:00:00+00:00",
+      "tier": "groundswell",
+      "wind_dir": "W"
+    }
   },
   "now": {
     "face_ft": 1.0,
     "is_good": false,
-    "model_hour_utc": "2026-12-20T23:00:00+00:00",
-    "period_s": 7.5,
+    "model_hour_utc": "2026-12-21T02:00:00+00:00",
+    "period_s": 8.2,
     "reasons": [
-      "WVHT 1.6 < 3.0ft"
+      "WVHT 1.4 < 3.0ft"
     ],
     "skill": {
       "emoji": "\ud83c\udf0a",
@@ -29,12 +59,12 @@
       "note": "1.0ft @ 8s \u2014 small and forgiving. Good for practicing pop-ups."
     },
     "swell_dir": "SE",
-    "swell_dir_deg": 126,
-    "swell_ft": 1.6,
+    "swell_dir_deg": 134,
+    "swell_ft": 1.4,
     "tier": null,
-    "wind_dir": "WNW",
-    "wind_dir_deg": 282,
-    "wind_speed_kt": 5.7
+    "wind_dir": "WSW",
+    "wind_dir_deg": 257,
+    "wind_speed_kt": 9.3
   },
   "spot": {
     "lat": 41.37378,

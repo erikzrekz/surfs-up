@@ -2,43 +2,74 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 12h34 (7:08 AM)",
+    "note": "Sunrise in 9h27 (7:08 AM)",
     "status": "night",
     "sunrise_local": "7:07 AM",
     "sunset_local": "4:19 PM"
   },
-  "fetched_at": "2026-12-20T23:33:51.609854+00:00",
+  "fetched_at": "2026-12-21T02:41:21.534124+00:00",
   "forecast": {
-    "all_windows_72h": [],
+    "all_windows_72h": [
+      {
+        "duration_h": 9,
+        "end_local": "2026-12-25T16:00:00-05:00",
+        "end_utc": "2026-12-25T21:00:00+00:00",
+        "id": "351fad551200",
+        "peak_face_ft": 6.7,
+        "peak_period_s": 9.2,
+        "peak_swell_ft": 8.8,
+        "peak_wind_kt": 16.0,
+        "score": 221.9,
+        "start_local": "2026-12-25T07:00:00-05:00",
+        "start_utc": "2026-12-25T12:00:00+00:00",
+        "tier": "groundswell",
+        "wind_dir": "W"
+      }
+    ],
     "lat": 41.291664,
     "lon": -71.54166,
-    "next_window": null
+    "next_window": {
+      "duration_h": 9,
+      "end_local": "2026-12-25T16:00:00-05:00",
+      "end_utc": "2026-12-25T21:00:00+00:00",
+      "id": "351fad551200",
+      "peak_face_ft": 6.7,
+      "peak_period_s": 9.2,
+      "peak_swell_ft": 8.8,
+      "peak_wind_kt": 16.0,
+      "score": 221.9,
+      "start_local": "2026-12-25T07:00:00-05:00",
+      "start_utc": "2026-12-25T12:00:00+00:00",
+      "tier": "groundswell",
+      "wind_dir": "W"
+    }
   },
   "nowcast": {
-    "apd_s": 4.3,
+    "apd_s": 3.9,
     "dpd_s": 4.0,
     "face_ft": 1.6,
     "is_good": false,
-    "observed_at": "2026-12-20T23:15:44+00:00",
+    "observed_at": "2026-12-21T02:15:44+00:00",
     "reasons": [
-      "DPD 4.0 < 7.0s"
+      "DPD 4.0 < 7.0s",
+      "wind 18.0kt @ 251\u00b0 (need \u226415.0kt or offshore \u226425.0kt)"
     ],
     "skill": {
-      "emoji": "\ud83c\udf0a",
-      "label": "Mushy fun",
+      "emoji": "\ud83d\udca8",
+      "label": "Blown out",
       "level": "marginal",
-      "note": "1.6ft @ 4s \u2014 small and forgiving. Good for practicing pop-ups."
+      "note": "Wind 18kt \u2014 surface will be choppy. Small and messy."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
-    "swell_dir": "WNW",
-    "swell_dir_deg": 286.0,
+    "swell_dir": "W",
+    "swell_dir_deg": 268.0,
     "tier": null,
-    "wind_dir": "W",
-    "wind_dir_deg": 279,
+    "wind_dir": "WSW",
+    "wind_dir_deg": 251,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 12.3,
+    "wind_speed_kt": 18.0,
     "wvht_ft": 3.6
   },
   "thresholds": {
