@@ -1,75 +1,43 @@
 {
   "daylight": {
-    "emoji": "\ud83c\udf19",
-    "label": "Dark",
-    "note": "Sunrise in 2h25 (7:08 AM)",
-    "status": "night",
+    "emoji": "\u2600\ufe0f",
+    "label": "Daylight",
+    "note": "Sunset 4:20 PM",
+    "status": "day",
     "sunrise_local": "7:08 AM",
     "sunset_local": "4:20 PM"
   },
-  "fetched_at": "2026-12-21T09:43:09.463039+00:00",
+  "fetched_at": "2026-12-21T19:29:36.173668+00:00",
   "forecast": {
-    "all_windows_72h": [
-      {
-        "duration_h": 5,
-        "end_local": "2026-12-25T15:00:00-05:00",
-        "end_utc": "2026-12-25T20:00:00+00:00",
-        "id": "402f27672957",
-        "peak_face_ft": 6.2,
-        "peak_period_s": 9.2,
-        "peak_swell_ft": 8.1,
-        "peak_wind_kt": 14.6,
-        "score": 113.16,
-        "start_local": "2026-12-25T10:00:00-05:00",
-        "start_utc": "2026-12-25T15:00:00+00:00",
-        "tier": "groundswell",
-        "wind_dir": "W"
-      }
-    ],
+    "all_windows_72h": [],
     "lat": 41.291664,
     "lon": -71.54166,
-    "next_window": {
-      "duration_h": 5,
-      "end_local": "2026-12-25T15:00:00-05:00",
-      "end_utc": "2026-12-25T20:00:00+00:00",
-      "id": "402f27672957",
-      "peak_face_ft": 6.2,
-      "peak_period_s": 9.2,
-      "peak_swell_ft": 8.1,
-      "peak_wind_kt": 14.6,
-      "score": 113.16,
-      "start_local": "2026-12-25T10:00:00-05:00",
-      "start_utc": "2026-12-25T15:00:00+00:00",
-      "tier": "groundswell",
-      "wind_dir": "W"
-    }
+    "next_window": null
   },
   "nowcast": {
-    "apd_s": 4.4,
-    "dpd_s": 6.0,
-    "face_ft": 2.1,
-    "is_good": false,
-    "observed_at": "2026-12-21T09:15:40+00:00",
-    "reasons": [
-      "DPD 6.0 < 7.0s"
-    ],
+    "apd_s": 5.6,
+    "dpd_s": 7.0,
+    "face_ft": 5.0,
+    "is_good": true,
+    "observed_at": "2026-12-21T19:00:56+00:00",
+    "reasons": [],
     "skill": {
-      "emoji": "\ud83d\ude24",
-      "label": "You're gonna get worked",
-      "level": "worked",
-      "note": "2.1ft @ 6s \u2014 short-period windswell. Expect a beating on the paddle-out."
+      "emoji": "\ud83e\udee0",
+      "label": "Too big for you",
+      "level": "out-of-range",
+      "note": "~5ft face \u2014 sit this one out and watch."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
     "swell_dir": "WSW",
-    "swell_dir_deg": 241.0,
-    "tier": null,
-    "wind_dir": "WSW",
-    "wind_dir_deg": 242,
+    "swell_dir_deg": 245.0,
+    "tier": "groundswell",
+    "wind_dir": "WNW",
+    "wind_dir_deg": 282,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 13.6,
-    "wvht_ft": 4.3
+    "wind_speed_kt": 23.8,
+    "wvht_ft": 8.5
   },
   "thresholds": {
     "clean_dpd_s": 5.0,
