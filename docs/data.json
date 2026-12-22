@@ -1,25 +1,55 @@
 {
   "daylight": {
-    "emoji": "\u2600\ufe0f",
-    "label": "Daylight",
-    "note": "Sunset 4:20 PM",
-    "status": "day",
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 10h22 (7:09 AM)",
+    "status": "night",
     "sunrise_local": "7:08 AM",
     "sunset_local": "4:20 PM"
   },
-  "fetched_at": "2026-12-21T19:29:36.173668+00:00",
+  "fetched_at": "2026-12-22T01:47:10.206211+00:00",
   "forecast": {
-    "all_windows_72h": [],
+    "all_windows_72h": [
+      {
+        "duration_h": 3,
+        "end_local": "2026-12-25T11:00:00-05:00",
+        "end_utc": "2026-12-25T16:00:00+00:00",
+        "id": "f3ee553bdd6b",
+        "peak_face_ft": 6.9,
+        "peak_period_s": 9.4,
+        "peak_swell_ft": 8.8,
+        "peak_wind_kt": 17.2,
+        "score": 75.98,
+        "start_local": "2026-12-25T08:00:00-05:00",
+        "start_utc": "2026-12-25T13:00:00+00:00",
+        "tier": "groundswell",
+        "wind_dir": "W"
+      }
+    ],
     "lat": 41.291664,
     "lon": -71.54166,
-    "next_window": null
+    "next_window": {
+      "duration_h": 3,
+      "end_local": "2026-12-25T11:00:00-05:00",
+      "end_utc": "2026-12-25T16:00:00+00:00",
+      "id": "f3ee553bdd6b",
+      "peak_face_ft": 6.9,
+      "peak_period_s": 9.4,
+      "peak_swell_ft": 8.8,
+      "peak_wind_kt": 17.2,
+      "score": 75.98,
+      "start_local": "2026-12-25T08:00:00-05:00",
+      "start_utc": "2026-12-25T13:00:00+00:00",
+      "tier": "groundswell",
+      "wind_dir": "W"
+    }
   },
   "nowcast": {
-    "apd_s": 5.6,
-    "dpd_s": 7.0,
-    "face_ft": 5.0,
+    "apd_s": null,
+    "dpd_s": 8.0,
+    "face_ft": 5.3,
     "is_good": true,
-    "observed_at": "2026-12-21T19:00:56+00:00",
+    "observed_at": "2026-12-22T01:45:42+00:00",
     "reasons": [],
     "skill": {
       "emoji": "\ud83e\udee0",
@@ -30,14 +60,14 @@
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
-    "swell_dir": "WSW",
-    "swell_dir_deg": 245.0,
+    "swell_dir": null,
+    "swell_dir_deg": null,
     "tier": "groundswell",
     "wind_dir": "WNW",
-    "wind_dir_deg": 282,
+    "wind_dir_deg": 299,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 23.8,
-    "wvht_ft": 8.5
+    "wind_speed_kt": 19.9,
+    "wvht_ft": 7.9
   },
   "thresholds": {
     "clean_dpd_s": 5.0,

@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\u2600\ufe0f",
-    "label": "Daylight",
-    "note": "Sunset 4:33 PM",
-    "status": "day",
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 10h28 (7:15 AM)",
+    "status": "night",
     "sunrise_local": "7:14 AM",
     "sunset_local": "4:33 PM"
   },
-  "fetched_at": "2026-12-21T19:29:36.173668+00:00",
+  "fetched_at": "2026-12-22T01:47:10.206211+00:00",
   "forecast": {
     "all_windows_120h": [
       {
@@ -15,30 +15,45 @@
         "end_local": "2026-12-24T19:00:00-05:00",
         "end_utc": "2026-12-25T00:00:00+00:00",
         "id": "ebd9cb40ea5e",
-        "peak_face_ft": 6.7,
-        "peak_period_s": 8.8,
-        "peak_swell_ft": 9.1,
-        "peak_wind_kt": 13.5,
-        "score": 121.44,
+        "peak_face_ft": 7.5,
+        "peak_period_s": 10.1,
+        "peak_swell_ft": 8.9,
+        "peak_wind_kt": 11.7,
+        "score": 135.68,
         "start_local": "2026-12-24T14:00:00-05:00",
         "start_utc": "2026-12-24T19:00:00+00:00",
         "tier": "groundswell",
-        "wind_dir": "SSE"
+        "wind_dir": "S"
       },
       {
-        "duration_h": 4,
-        "end_local": "2026-12-25T10:00:00-05:00",
-        "end_utc": "2026-12-25T15:00:00+00:00",
-        "id": "9e41a5593e64",
-        "peak_face_ft": 5.8,
-        "peak_period_s": 9.1,
-        "peak_swell_ft": 7.7,
-        "peak_wind_kt": 16.5,
-        "score": 85.43,
+        "duration_h": 3,
+        "end_local": "2026-12-25T09:00:00-05:00",
+        "end_utc": "2026-12-25T14:00:00+00:00",
+        "id": "a2633142ee56",
+        "peak_face_ft": 5.6,
+        "peak_period_s": 9.0,
+        "peak_swell_ft": 7.5,
+        "peak_wind_kt": 16.2,
+        "score": 61.56,
         "start_local": "2026-12-25T06:00:00-05:00",
         "start_utc": "2026-12-25T11:00:00+00:00",
         "tier": "groundswell",
         "wind_dir": "W"
+      },
+      {
+        "duration_h": 13,
+        "end_local": "2026-12-26T19:00:00-05:00",
+        "end_utc": "2026-12-27T00:00:00+00:00",
+        "id": "336eb59a848e",
+        "peak_face_ft": 2.7,
+        "peak_period_s": 8.7,
+        "peak_swell_ft": 3.7,
+        "peak_wind_kt": 11.2,
+        "score": 128.93,
+        "start_local": "2026-12-26T06:00:00-05:00",
+        "start_utc": "2026-12-26T11:00:00+00:00",
+        "tier": "groundswell",
+        "wind_dir": "SW"
       }
     ],
     "lat": 40.125,
@@ -48,38 +63,38 @@
       "end_local": "2026-12-24T19:00:00-05:00",
       "end_utc": "2026-12-25T00:00:00+00:00",
       "id": "ebd9cb40ea5e",
-      "peak_face_ft": 6.7,
-      "peak_period_s": 8.8,
-      "peak_swell_ft": 9.1,
-      "peak_wind_kt": 13.5,
-      "score": 121.44,
+      "peak_face_ft": 7.5,
+      "peak_period_s": 10.1,
+      "peak_swell_ft": 8.9,
+      "peak_wind_kt": 11.7,
+      "score": 135.68,
       "start_local": "2026-12-24T14:00:00-05:00",
       "start_utc": "2026-12-24T19:00:00+00:00",
       "tier": "groundswell",
-      "wind_dir": "SSE"
+      "wind_dir": "S"
     }
   },
   "now": {
-    "face_ft": 1.7,
+    "face_ft": 2.0,
     "is_good": false,
-    "model_hour_utc": "2026-12-21T19:00:00+00:00",
+    "model_hour_utc": "2026-12-22T01:00:00+00:00",
     "period_s": 9.2,
     "reasons": [
-      "WVHT 2.2 < 3.0ft"
+      "WVHT 2.6 < 3.0ft"
     ],
     "skill": {
-      "emoji": "\ud83c\udf0a",
-      "label": "Mushy fun",
-      "level": "marginal",
-      "note": "1.7ft @ 9s \u2014 small and forgiving. Good for practicing pop-ups."
+      "emoji": "\ud83e\udd19",
+      "label": "This is your wave",
+      "level": "manageable",
+      "note": "2.0ft @ 9s, wind 7kt. Clean enough, sized right \u2014 go."
     },
     "swell_dir": "E",
     "swell_dir_deg": 97,
-    "swell_ft": 2.2,
+    "swell_ft": 2.6,
     "tier": null,
     "wind_dir": "WNW",
-    "wind_dir_deg": 285,
-    "wind_speed_kt": 13.0
+    "wind_dir_deg": 296,
+    "wind_speed_kt": 6.7
   },
   "spot": {
     "lat": 40.1018,
