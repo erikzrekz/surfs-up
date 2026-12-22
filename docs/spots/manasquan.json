@@ -2,12 +2,12 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 10h28 (7:15 AM)",
+    "note": "Sunrise in 3h44 (7:15 AM)",
     "status": "night",
-    "sunrise_local": "7:14 AM",
-    "sunset_local": "4:33 PM"
+    "sunrise_local": "7:15 AM",
+    "sunset_local": "4:34 PM"
   },
-  "fetched_at": "2026-12-22T01:47:10.206211+00:00",
+  "fetched_at": "2026-12-22T08:31:08.123910+00:00",
   "forecast": {
     "all_windows_120h": [
       {
@@ -18,27 +18,12 @@
         "peak_face_ft": 7.5,
         "peak_period_s": 10.1,
         "peak_swell_ft": 8.9,
-        "peak_wind_kt": 11.7,
+        "peak_wind_kt": 10.6,
         "score": 135.68,
         "start_local": "2026-12-24T14:00:00-05:00",
         "start_utc": "2026-12-24T19:00:00+00:00",
         "tier": "groundswell",
-        "wind_dir": "S"
-      },
-      {
-        "duration_h": 3,
-        "end_local": "2026-12-25T09:00:00-05:00",
-        "end_utc": "2026-12-25T14:00:00+00:00",
-        "id": "a2633142ee56",
-        "peak_face_ft": 5.6,
-        "peak_period_s": 9.0,
-        "peak_swell_ft": 7.5,
-        "peak_wind_kt": 16.2,
-        "score": 61.56,
-        "start_local": "2026-12-25T06:00:00-05:00",
-        "start_utc": "2026-12-25T11:00:00+00:00",
-        "tier": "groundswell",
-        "wind_dir": "W"
+        "wind_dir": "SSE"
       },
       {
         "duration_h": 13,
@@ -66,35 +51,35 @@
       "peak_face_ft": 7.5,
       "peak_period_s": 10.1,
       "peak_swell_ft": 8.9,
-      "peak_wind_kt": 11.7,
+      "peak_wind_kt": 10.6,
       "score": 135.68,
       "start_local": "2026-12-24T14:00:00-05:00",
       "start_utc": "2026-12-24T19:00:00+00:00",
       "tier": "groundswell",
-      "wind_dir": "S"
+      "wind_dir": "SSE"
     }
   },
   "now": {
     "face_ft": 2.0,
     "is_good": false,
-    "model_hour_utc": "2026-12-22T01:00:00+00:00",
-    "period_s": 9.2,
+    "model_hour_utc": "2026-12-22T08:00:00+00:00",
+    "period_s": 9.8,
     "reasons": [
-      "WVHT 2.6 < 3.0ft"
+      "WVHT 2.5 < 3.0ft"
     ],
     "skill": {
       "emoji": "\ud83e\udd19",
       "label": "This is your wave",
       "level": "manageable",
-      "note": "2.0ft @ 9s, wind 7kt. Clean enough, sized right \u2014 go."
+      "note": "2.0ft @ 10s, wind 7kt. Clean enough, sized right \u2014 go."
     },
     "swell_dir": "E",
-    "swell_dir_deg": 97,
-    "swell_ft": 2.6,
+    "swell_dir_deg": 98,
+    "swell_ft": 2.5,
     "tier": null,
-    "wind_dir": "WNW",
-    "wind_dir_deg": 296,
-    "wind_speed_kt": 6.7
+    "wind_dir": "NNW",
+    "wind_dir_deg": 327,
+    "wind_speed_kt": 6.6
   },
   "spot": {
     "lat": 40.1018,
