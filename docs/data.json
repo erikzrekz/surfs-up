@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\ud83c\udf19",
-    "label": "Dark",
-    "note": "Sunrise in 3h38 (7:09 AM)",
-    "status": "night",
+    "emoji": "\u2600\ufe0f",
+    "label": "Daylight",
+    "note": "Sunset 4:20 PM",
+    "status": "day",
     "sunrise_local": "7:09 AM",
     "sunset_local": "4:20 PM"
   },
-  "fetched_at": "2026-12-22T08:31:08.123910+00:00",
+  "fetched_at": "2026-12-22T16:10:43.604308+00:00",
   "forecast": {
     "all_windows_72h": [],
     "lat": 41.291664,
@@ -15,29 +15,31 @@
     "next_window": null
   },
   "nowcast": {
-    "apd_s": 5.2,
-    "dpd_s": 9.0,
-    "face_ft": 4.9,
-    "is_good": true,
-    "observed_at": "2026-12-22T08:15:45+00:00",
-    "reasons": [],
+    "apd_s": 4.7,
+    "dpd_s": 4.0,
+    "face_ft": 2.1,
+    "is_good": false,
+    "observed_at": "2026-12-22T15:50:40+00:00",
+    "reasons": [
+      "DPD 4.0 < 7.0s"
+    ],
     "skill": {
-      "emoji": "\ud83d\udca8",
-      "label": "Blown out",
-      "level": "marginal",
-      "note": "Wind 16kt \u2014 surface will be choppy. Small and messy."
+      "emoji": "\ud83d\ude24",
+      "label": "You're gonna get worked",
+      "level": "worked",
+      "note": "2.1ft @ 4s \u2014 short-period windswell. Expect a beating on the paddle-out."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
-    "swell_dir": "SSW",
-    "swell_dir_deg": 208.0,
-    "tier": "groundswell",
-    "wind_dir": "WNW",
-    "wind_dir_deg": 294,
+    "swell_dir": "WNW",
+    "swell_dir_deg": 299.0,
+    "tier": null,
+    "wind_dir": "NW",
+    "wind_dir_deg": 319,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 16.5,
-    "wvht_ft": 6.6
+    "wind_speed_kt": 12.2,
+    "wvht_ft": 4.6
   },
   "thresholds": {
     "clean_dpd_s": 5.0,
