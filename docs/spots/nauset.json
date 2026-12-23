@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\ud83c\udf19",
-    "label": "Dark",
-    "note": "Sunrise in 4h12 (7:04 AM)",
-    "status": "night",
+    "emoji": "\u2600\ufe0f",
+    "label": "Daylight",
+    "note": "Sunset 4:13 PM",
+    "status": "day",
     "sunrise_local": "7:04 AM",
     "sunset_local": "4:13 PM"
   },
-  "fetched_at": "2026-12-23T07:51:54.249880+00:00",
+  "fetched_at": "2026-12-23T15:32:17.734192+00:00",
   "forecast": {
     "all_windows_120h": [],
     "lat": 41.791664,
@@ -17,8 +17,8 @@
   "now": {
     "face_ft": 0.5,
     "is_good": false,
-    "model_hour_utc": "2026-12-23T07:00:00+00:00",
-    "period_s": 9.2,
+    "model_hour_utc": "2026-12-23T15:00:00+00:00",
+    "period_s": 8.7,
     "reasons": [
       "WVHT 0.7 < 3.0ft"
     ],
@@ -33,8 +33,8 @@
     "swell_ft": 0.7,
     "tier": null,
     "wind_dir": "SSE",
-    "wind_dir_deg": 160,
-    "wind_speed_kt": 2.9
+    "wind_dir_deg": 151,
+    "wind_speed_kt": 11.8
   },
   "spot": {
     "lat": 41.7902,
