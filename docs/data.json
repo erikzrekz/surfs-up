@@ -2,74 +2,45 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 10h30 (7:09 AM)",
+    "note": "Sunrise in 4h17 (7:09 AM)",
     "status": "night",
     "sunrise_local": "7:09 AM",
-    "sunset_local": "4:20 PM"
+    "sunset_local": "4:21 PM"
   },
-  "fetched_at": "2026-12-23T01:39:09.877532+00:00",
+  "fetched_at": "2026-12-23T07:51:54.249880+00:00",
   "forecast": {
-    "all_windows_72h": [
-      {
-        "duration_h": 3,
-        "end_local": "2026-12-25T11:00:00-05:00",
-        "end_utc": "2026-12-25T16:00:00+00:00",
-        "id": "f3ee553bdd6b",
-        "peak_face_ft": 7.4,
-        "peak_period_s": 9.6,
-        "peak_swell_ft": 9.3,
-        "peak_wind_kt": 13.3,
-        "score": 80.79,
-        "start_local": "2026-12-25T08:00:00-05:00",
-        "start_utc": "2026-12-25T13:00:00+00:00",
-        "tier": "groundswell",
-        "wind_dir": "W"
-      }
-    ],
+    "all_windows_72h": [],
     "lat": 41.291664,
     "lon": -71.54166,
-    "next_window": {
-      "duration_h": 3,
-      "end_local": "2026-12-25T11:00:00-05:00",
-      "end_utc": "2026-12-25T16:00:00+00:00",
-      "id": "f3ee553bdd6b",
-      "peak_face_ft": 7.4,
-      "peak_period_s": 9.6,
-      "peak_swell_ft": 9.3,
-      "peak_wind_kt": 13.3,
-      "score": 80.79,
-      "start_local": "2026-12-25T08:00:00-05:00",
-      "start_utc": "2026-12-25T13:00:00+00:00",
-      "tier": "groundswell",
-      "wind_dir": "W"
-    }
+    "next_window": null
   },
   "nowcast": {
-    "apd_s": 5.3,
-    "dpd_s": 11.0,
-    "face_ft": 1.8,
+    "apd_s": 3.5,
+    "dpd_s": 3.0,
+    "face_ft": 1.0,
     "is_good": false,
-    "observed_at": "2026-12-23T01:15:42+00:00",
+    "observed_at": "2026-12-23T07:50:45+00:00",
     "reasons": [
-      "WVHT 2.0 < 3.0ft"
+      "WVHT 2.3 < 3.0ft",
+      "DPD 3.0 < 7.0s"
     ],
     "skill": {
-      "emoji": "\ud83e\udd19",
-      "label": "This is your wave",
-      "level": "manageable",
-      "note": "1.8ft @ 11s, wind 9kt. Clean enough, sized right \u2014 go."
+      "emoji": "\ud83c\udf0a",
+      "label": "Mushy fun",
+      "level": "marginal",
+      "note": "1.0ft @ 3s \u2014 small and forgiving. Good for practicing pop-ups."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
     "swell_dir": "SE",
-    "swell_dir_deg": 135.0,
+    "swell_dir_deg": 132.0,
     "tier": null,
-    "wind_dir": "SE",
-    "wind_dir_deg": 144,
+    "wind_dir": "S",
+    "wind_dir_deg": 170,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 9.1,
-    "wvht_ft": 2.0
+    "wind_speed_kt": 10.2,
+    "wvht_ft": 2.3
   },
   "thresholds": {
     "clean_dpd_s": 5.0,
