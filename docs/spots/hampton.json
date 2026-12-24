@@ -1,72 +1,7 @@
 {
-  "daylight": {
-    "emoji": "\u2600\ufe0f",
-    "label": "Daylight",
-    "note": "Sunset 4:13 PM",
-    "status": "day",
-    "sunrise_local": "7:12 AM",
-    "sunset_local": "4:13 PM"
-  },
-  "fetched_at": "2026-12-24T15:00:46.820533+00:00",
-  "forecast": {
-    "all_windows_120h": [
-      {
-        "duration_h": 13,
-        "end_local": "2026-12-25T19:00:00-05:00",
-        "end_utc": "2026-12-26T00:00:00+00:00",
-        "id": "16b4455c75c4",
-        "peak_face_ft": 4.9,
-        "peak_period_s": 8.9,
-        "peak_swell_ft": 6.6,
-        "peak_wind_kt": 14.9,
-        "score": 231.4,
-        "start_local": "2026-12-25T06:00:00-05:00",
-        "start_utc": "2026-12-25T11:00:00+00:00",
-        "tier": "groundswell",
-        "wind_dir": "WNW"
-      }
-    ],
-    "lat": 42.958336,
-    "lon": -70.70833,
-    "next_window": {
-      "duration_h": 13,
-      "end_local": "2026-12-25T19:00:00-05:00",
-      "end_utc": "2026-12-26T00:00:00+00:00",
-      "id": "16b4455c75c4",
-      "peak_face_ft": 4.9,
-      "peak_period_s": 8.9,
-      "peak_swell_ft": 6.6,
-      "peak_wind_kt": 14.9,
-      "score": 231.4,
-      "start_local": "2026-12-25T06:00:00-05:00",
-      "start_utc": "2026-12-25T11:00:00+00:00",
-      "tier": "groundswell",
-      "wind_dir": "WNW"
-    }
-  },
-  "now": {
-    "face_ft": 1.0,
-    "is_good": false,
-    "model_hour_utc": "2026-12-24T15:00:00+00:00",
-    "period_s": 7.0,
-    "reasons": [
-      "WVHT 1.8 < 3.0ft",
-      "DPD 6.95 < 7.0s"
-    ],
-    "skill": {
-      "emoji": "\ud83c\udf0a",
-      "label": "Mushy fun",
-      "level": "marginal",
-      "note": "1.0ft @ 7s \u2014 small and forgiving. Good for practicing pop-ups."
-    },
-    "swell_dir": "E",
-    "swell_dir_deg": 98,
-    "swell_ft": 1.8,
-    "tier": null,
-    "wind_dir": "SSE",
-    "wind_dir_deg": 153,
-    "wind_speed_kt": 13.6
-  },
+  "fetched_at": "2026-12-24T20:39:15.169577+00:00",
+  "forecast": null,
+  "now": null,
   "spot": {
     "lat": 42.9067,
     "lon": -70.8044,
