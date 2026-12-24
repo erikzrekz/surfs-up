@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\ud83c\udf07",
-    "label": "Last light",
-    "note": "Sunset in 37 min \u2014 burn-rate session",
-    "status": "dusk",
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 11h04 (7:16 AM)",
+    "status": "night",
     "sunrise_local": "7:15 AM",
     "sunset_local": "4:31 PM"
   },
-  "fetched_at": "2026-12-23T20:53:55.443670+00:00",
+  "fetched_at": "2026-12-24T01:11:30.579861+00:00",
   "forecast": {
     "all_windows_120h": [
       {
@@ -15,11 +15,11 @@
         "end_local": "2026-12-25T09:00:00-05:00",
         "end_utc": "2026-12-25T14:00:00+00:00",
         "id": "a2633142ee56",
-        "peak_face_ft": 5.9,
-        "peak_period_s": 9.4,
-        "peak_swell_ft": 7.5,
+        "peak_face_ft": 6.1,
+        "peak_period_s": 9.6,
+        "peak_swell_ft": 7.7,
         "peak_wind_kt": 14.5,
-        "score": 64.86,
+        "score": 67.61,
         "start_local": "2026-12-25T06:00:00-05:00",
         "start_utc": "2026-12-25T11:00:00+00:00",
         "tier": "groundswell",
@@ -33,11 +33,11 @@
       "end_local": "2026-12-25T09:00:00-05:00",
       "end_utc": "2026-12-25T14:00:00+00:00",
       "id": "a2633142ee56",
-      "peak_face_ft": 5.9,
-      "peak_period_s": 9.4,
-      "peak_swell_ft": 7.5,
+      "peak_face_ft": 6.1,
+      "peak_period_s": 9.6,
+      "peak_swell_ft": 7.7,
       "peak_wind_kt": 14.5,
-      "score": 64.86,
+      "score": 67.61,
       "start_local": "2026-12-25T06:00:00-05:00",
       "start_utc": "2026-12-25T11:00:00+00:00",
       "tier": "groundswell",
@@ -45,28 +45,28 @@
     }
   },
   "now": {
-    "face_ft": 0.5,
+    "face_ft": 0.6,
     "is_good": false,
-    "model_hour_utc": "2026-12-23T20:00:00+00:00",
-    "period_s": 6.8,
+    "model_hour_utc": "2026-12-24T01:00:00+00:00",
+    "period_s": 5.5,
     "reasons": [
-      "WVHT 0.9 < 3.0ft",
-      "DPD 6.75 < 7.0s",
-      "wind 17.4kt @ 156\u00b0 (need \u226415.0kt or offshore \u226425.0kt)"
+      "WVHT 1.4 < 3.0ft",
+      "DPD 5.55 < 7.0s",
+      "wind 16.4kt @ 145\u00b0 (need \u226415.0kt or offshore \u226425.0kt)"
     ],
     "skill": {
       "emoji": "\ud83e\udd71",
       "label": "Flat",
       "level": "flat",
-      "note": "~0.5ft face. Nothing to ride. Coffee instead."
+      "note": "~0.6ft face. Nothing to ride. Coffee instead."
     },
     "swell_dir": "S",
-    "swell_dir_deg": 188,
-    "swell_ft": 0.9,
+    "swell_dir_deg": 183,
+    "swell_ft": 1.4,
     "tier": null,
-    "wind_dir": "SSE",
-    "wind_dir_deg": 156,
-    "wind_speed_kt": 17.4
+    "wind_dir": "SE",
+    "wind_dir_deg": 145,
+    "wind_speed_kt": 16.4
   },
   "spot": {
     "lat": 40.586,

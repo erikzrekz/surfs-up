@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\ud83c\udf07",
-    "label": "Last light",
-    "note": "Sunset in 26 min \u2014 burn-rate session",
-    "status": "dusk",
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 10h58 (7:10 AM)",
+    "status": "night",
     "sunrise_local": "7:09 AM",
     "sunset_local": "4:20 PM"
   },
-  "fetched_at": "2026-12-23T20:53:55.443670+00:00",
+  "fetched_at": "2026-12-24T01:11:30.579861+00:00",
   "forecast": {
     "all_windows_120h": [
       {
@@ -15,11 +15,11 @@
         "end_local": "2026-12-25T12:00:00-05:00",
         "end_utc": "2026-12-25T17:00:00+00:00",
         "id": "f0d47de76754",
-        "peak_face_ft": 8.8,
-        "peak_period_s": 9.6,
-        "peak_swell_ft": 11.0,
+        "peak_face_ft": 9.0,
+        "peak_period_s": 9.7,
+        "peak_swell_ft": 11.1,
         "peak_wind_kt": 14.8,
-        "score": 96.19,
+        "score": 98.36,
         "start_local": "2026-12-25T09:00:00-05:00",
         "start_utc": "2026-12-25T14:00:00+00:00",
         "tier": "groundswell",
@@ -33,11 +33,11 @@
       "end_local": "2026-12-25T12:00:00-05:00",
       "end_utc": "2026-12-25T17:00:00+00:00",
       "id": "f0d47de76754",
-      "peak_face_ft": 8.8,
-      "peak_period_s": 9.6,
-      "peak_swell_ft": 11.0,
+      "peak_face_ft": 9.0,
+      "peak_period_s": 9.7,
+      "peak_swell_ft": 11.1,
       "peak_wind_kt": 14.8,
-      "score": 96.19,
+      "score": 98.36,
       "start_local": "2026-12-25T09:00:00-05:00",
       "start_utc": "2026-12-25T14:00:00+00:00",
       "tier": "groundswell",
@@ -47,11 +47,11 @@
   "now": {
     "face_ft": 0.7,
     "is_good": false,
-    "model_hour_utc": "2026-12-23T20:00:00+00:00",
-    "period_s": 4.3,
+    "model_hour_utc": "2026-12-24T01:00:00+00:00",
+    "period_s": 4.8,
     "reasons": [
-      "WVHT 1.6 < 3.0ft",
-      "DPD 4.35 < 7.0s"
+      "WVHT 1.5 < 3.0ft",
+      "DPD 4.75 < 7.0s"
     ],
     "skill": {
       "emoji": "\ud83e\udd71",
@@ -60,12 +60,12 @@
       "note": "~0.7ft face. Nothing to ride. Coffee instead."
     },
     "swell_dir": "SSW",
-    "swell_dir_deg": 203,
-    "swell_ft": 1.6,
+    "swell_dir_deg": 210,
+    "swell_ft": 1.5,
     "tier": null,
-    "wind_dir": "ESE",
-    "wind_dir_deg": 119,
-    "wind_speed_kt": 6.4
+    "wind_dir": "SSE",
+    "wind_dir_deg": 157,
+    "wind_speed_kt": 10.5
   },
   "spot": {
     "lat": 41.4324,
