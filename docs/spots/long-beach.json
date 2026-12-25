@@ -1,7 +1,84 @@
 {
-  "fetched_at": "2026-12-24T20:39:15.169577+00:00",
-  "forecast": null,
-  "now": null,
+  "daylight": {
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 11h29 (7:16 AM)",
+    "status": "night",
+    "sunrise_local": "7:16 AM",
+    "sunset_local": "4:32 PM"
+  },
+  "fetched_at": "2026-12-25T00:47:26.284312+00:00",
+  "forecast": {
+    "all_windows_120h": [
+      {
+        "duration_h": 6,
+        "end_local": "2026-12-25T12:00:00-05:00",
+        "end_utc": "2026-12-25T17:00:00+00:00",
+        "id": "ce20ad4d89f5",
+        "peak_face_ft": 6.2,
+        "peak_period_s": 9.6,
+        "peak_swell_ft": 7.8,
+        "peak_wind_kt": 14.0,
+        "score": 137.09,
+        "start_local": "2026-12-25T06:00:00-05:00",
+        "start_utc": "2026-12-25T11:00:00+00:00",
+        "tier": "groundswell",
+        "wind_dir": "W"
+      },
+      {
+        "duration_h": 6,
+        "end_local": "2026-12-26T12:00:00-05:00",
+        "end_utc": "2026-12-26T17:00:00+00:00",
+        "id": "efc75bef6fee",
+        "peak_face_ft": 2.7,
+        "peak_period_s": 8.9,
+        "peak_swell_ft": 3.7,
+        "peak_wind_kt": 13.2,
+        "score": 60.88,
+        "start_local": "2026-12-26T06:00:00-05:00",
+        "start_utc": "2026-12-26T11:00:00+00:00",
+        "tier": "groundswell",
+        "wind_dir": "WSW"
+      }
+    ],
+    "lat": 40.625,
+    "lon": -73.62499,
+    "next_window": {
+      "duration_h": 6,
+      "end_local": "2026-12-25T12:00:00-05:00",
+      "end_utc": "2026-12-25T17:00:00+00:00",
+      "id": "ce20ad4d89f5",
+      "peak_face_ft": 6.2,
+      "peak_period_s": 9.6,
+      "peak_swell_ft": 7.8,
+      "peak_wind_kt": 14.0,
+      "score": 137.09,
+      "start_local": "2026-12-25T06:00:00-05:00",
+      "start_utc": "2026-12-25T11:00:00+00:00",
+      "tier": "groundswell",
+      "wind_dir": "W"
+    }
+  },
+  "now": {
+    "face_ft": 7.0,
+    "is_good": true,
+    "model_hour_utc": "2026-12-25T00:00:00+00:00",
+    "period_s": 8.8,
+    "reasons": [],
+    "skill": {
+      "emoji": "\ud83e\udee0",
+      "label": "Too big for you",
+      "level": "out-of-range",
+      "note": "~7ft face \u2014 sit this one out and watch."
+    },
+    "swell_dir": "SSE",
+    "swell_dir_deg": 163,
+    "swell_ft": 9.5,
+    "tier": "groundswell",
+    "wind_dir": "SW",
+    "wind_dir_deg": 215,
+    "wind_speed_kt": 8.9
+  },
   "spot": {
     "lat": 40.586,
     "lon": -73.6592,
