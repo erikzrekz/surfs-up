@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\u2600\ufe0f",
-    "label": "Daylight",
-    "note": "Sunset 4:22 PM",
-    "status": "day",
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 13h43 (7:10 AM)",
+    "status": "night",
     "sunrise_local": "7:10 AM",
     "sunset_local": "4:22 PM"
   },
-  "fetched_at": "2026-12-26T18:38:41.814023+00:00",
+  "fetched_at": "2026-12-26T22:26:35.437619+00:00",
   "forecast": {
     "all_windows_72h": [
       {
@@ -45,13 +45,13 @@
     }
   },
   "nowcast": {
-    "apd_s": 6.0,
+    "apd_s": 5.7,
     "dpd_s": 11.0,
     "face_ft": 6.9,
     "is_good": false,
-    "observed_at": "2026-12-26T18:20:42+00:00",
+    "observed_at": "2026-12-26T22:15:43+00:00",
     "reasons": [
-      "wind 18.5kt @ 245\u00b0 (need \u226415.0kt or offshore \u226425.0kt)"
+      "wind 24.0kt @ 246\u00b0 (need \u226415.0kt or offshore \u226425.0kt)"
     ],
     "skill": {
       "emoji": "\ud83e\udee0",
@@ -63,12 +63,12 @@
     "stale": false,
     "station": 44097,
     "swell_dir": "SSE",
-    "swell_dir_deg": 151.0,
+    "swell_dir_deg": 155.0,
     "tier": null,
     "wind_dir": "WSW",
-    "wind_dir_deg": 245,
+    "wind_dir_deg": 246,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 18.5,
+    "wind_speed_kt": 24.0,
     "wvht_ft": 7.5
   },
   "thresholds": {
