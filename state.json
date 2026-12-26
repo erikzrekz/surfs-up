@@ -1,7 +1,7 @@
 {
-  "forecast_last_sent_at": "2026-12-25T20:32:50.020621+00:00",
-  "forecast_last_window_id": "50c5ac1023c2",
-  "forecast_last_window_score": 87.19200000000001,
+  "forecast_last_sent_at": "2026-12-26T00:35:25.792943+00:00",
+  "forecast_last_window_id": "7bf139256387",
+  "forecast_last_window_score": 64.628,
   "nowcast_last_sent_day_utc": "2026-12-25",
-  "nowcast_was_good": true
+  "nowcast_was_good": false
 }
