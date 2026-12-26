@@ -1,7 +1,57 @@
 {
-  "fetched_at": "2026-12-26T13:45:33.267846+00:00",
-  "forecast": null,
-  "now": null,
+  "daylight": {
+    "emoji": "\u2600\ufe0f",
+    "label": "Daylight",
+    "note": "Sunset 4:33 PM",
+    "status": "day",
+    "sunrise_local": "7:16 AM",
+    "sunset_local": "4:33 PM"
+  },
+  "fetched_at": "2026-12-26T18:38:41.814023+00:00",
+  "forecast": {
+    "all_windows_120h": [
+      {
+        "duration_h": 7,
+        "end_local": "2026-12-26T13:00:00-05:00",
+        "end_utc": "2026-12-26T18:00:00+00:00",
+        "id": "fa55ba3d0736",
+        "peak_face_ft": 2.8,
+        "peak_period_s": 9.1,
+        "peak_swell_ft": 3.7,
+        "peak_wind_kt": 12.3,
+        "score": 72.62,
+        "start_local": "2026-12-26T06:00:00-05:00",
+        "start_utc": "2026-12-26T11:00:00+00:00",
+        "tier": "groundswell",
+        "wind_dir": "WSW"
+      }
+    ],
+    "lat": 40.625,
+    "lon": -73.62499,
+    "next_window": null
+  },
+  "now": {
+    "face_ft": 2.1,
+    "is_good": false,
+    "model_hour_utc": "2026-12-26T18:00:00+00:00",
+    "period_s": 9.2,
+    "reasons": [
+      "WVHT 2.8 < 3.0ft"
+    ],
+    "skill": {
+      "emoji": "\ud83e\udd19",
+      "label": "This is your wave",
+      "level": "manageable",
+      "note": "2.1ft @ 9s, wind 11kt. Clean enough, sized right \u2014 go."
+    },
+    "swell_dir": "SE",
+    "swell_dir_deg": 139,
+    "swell_ft": 2.8,
+    "tier": null,
+    "wind_dir": "WSW",
+    "wind_dir_deg": 242,
+    "wind_speed_kt": 10.9
+  },
   "spot": {
     "lat": 40.586,
     "lon": -73.6592,

@@ -7,7 +7,7 @@
     "sunrise_local": "7:17 AM",
     "sunset_local": "4:36 PM"
   },
-  "fetched_at": "2026-12-26T13:45:33.267846+00:00",
+  "fetched_at": "2026-12-26T18:38:41.814023+00:00",
   "forecast": {
     "all_windows_120h": [
       {
@@ -18,12 +18,12 @@
         "peak_face_ft": 3.0,
         "peak_period_s": 8.9,
         "peak_swell_ft": 4.0,
-        "peak_wind_kt": 9.0,
+        "peak_wind_kt": 10.2,
         "score": 141.15,
         "start_local": "2026-12-26T06:00:00-05:00",
         "start_utc": "2026-12-26T11:00:00+00:00",
         "tier": "groundswell",
-        "wind_dir": "SW"
+        "wind_dir": "WSW"
       },
       {
         "duration_h": 9,
@@ -33,7 +33,7 @@
         "peak_face_ft": 3.5,
         "peak_period_s": 9.1,
         "peak_swell_ft": 4.6,
-        "peak_wind_kt": 12.6,
+        "peak_wind_kt": 13.1,
         "score": 114.03,
         "start_local": "2026-12-29T06:00:00-05:00",
         "start_utc": "2026-12-29T11:00:00+00:00",
@@ -51,33 +51,33 @@
       "peak_face_ft": 3.0,
       "peak_period_s": 8.9,
       "peak_swell_ft": 4.0,
-      "peak_wind_kt": 9.0,
+      "peak_wind_kt": 10.2,
       "score": 141.15,
       "start_local": "2026-12-26T06:00:00-05:00",
       "start_utc": "2026-12-26T11:00:00+00:00",
       "tier": "groundswell",
-      "wind_dir": "SW"
+      "wind_dir": "WSW"
     }
   },
   "now": {
-    "face_ft": 2.9,
+    "face_ft": 2.5,
     "is_good": true,
-    "model_hour_utc": "2026-12-26T13:00:00+00:00",
-    "period_s": 8.8,
+    "model_hour_utc": "2026-12-26T18:00:00+00:00",
+    "period_s": 8.4,
     "reasons": [],
     "skill": {
       "emoji": "\ud83e\udd19",
       "label": "This is your wave",
       "level": "manageable",
-      "note": "2.9ft @ 9s, wind 8kt. Clean enough, sized right \u2014 go."
+      "note": "2.5ft @ 8s, wind 7kt. Clean enough, sized right \u2014 go."
     },
     "swell_dir": "SE",
-    "swell_dir_deg": 143,
-    "swell_ft": 3.9,
+    "swell_dir_deg": 140,
+    "swell_ft": 3.6,
     "tier": "groundswell",
-    "wind_dir": "WSW",
-    "wind_dir_deg": 240,
-    "wind_speed_kt": 8.2
+    "wind_dir": "SW",
+    "wind_dir_deg": 235,
+    "wind_speed_kt": 7.2
   },
   "spot": {
     "lat": 40.1018,
