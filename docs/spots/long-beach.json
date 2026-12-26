@@ -2,12 +2,12 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 11h41 (7:16 AM)",
+    "note": "Sunrise in 5h34 (7:16 AM)",
     "status": "night",
     "sunrise_local": "7:16 AM",
     "sunset_local": "4:33 PM"
   },
-  "fetched_at": "2026-12-26T00:35:25.792943+00:00",
+  "fetched_at": "2026-12-26T06:41:35.835315+00:00",
   "forecast": {
     "all_windows_120h": [
       {
@@ -18,27 +18,12 @@
         "peak_face_ft": 2.8,
         "peak_period_s": 9.0,
         "peak_swell_ft": 3.7,
-        "peak_wind_kt": 12.8,
+        "peak_wind_kt": 12.0,
         "score": 123.12,
         "start_local": "2026-12-26T06:00:00-05:00",
         "start_utc": "2026-12-26T11:00:00+00:00",
         "tier": "groundswell",
         "wind_dir": "SW"
-      },
-      {
-        "duration_h": 5,
-        "end_local": "2026-12-28T18:00:00-05:00",
-        "end_utc": "2026-12-28T23:00:00+00:00",
-        "id": "eb972d292291",
-        "peak_face_ft": 5.0,
-        "peak_period_s": 8.6,
-        "peak_swell_ft": 7.0,
-        "peak_wind_kt": 16.4,
-        "score": 91.16,
-        "start_local": "2026-12-28T13:00:00-05:00",
-        "start_utc": "2026-12-28T18:00:00+00:00",
-        "tier": "groundswell",
-        "wind_dir": "NE"
       }
     ],
     "lat": 40.625,
@@ -51,7 +36,7 @@
       "peak_face_ft": 2.8,
       "peak_period_s": 9.0,
       "peak_swell_ft": 3.7,
-      "peak_wind_kt": 12.8,
+      "peak_wind_kt": 12.0,
       "score": 123.12,
       "start_local": "2026-12-26T06:00:00-05:00",
       "start_utc": "2026-12-26T11:00:00+00:00",
@@ -60,24 +45,24 @@
     }
   },
   "now": {
-    "face_ft": 4.4,
+    "face_ft": 3.4,
     "is_good": true,
-    "model_hour_utc": "2026-12-26T00:00:00+00:00",
-    "period_s": 9.7,
+    "model_hour_utc": "2026-12-26T06:00:00+00:00",
+    "period_s": 9.2,
     "reasons": [],
     "skill": {
       "emoji": "\ud83c\udf0a",
       "label": "Mushy fun",
       "level": "marginal",
-      "note": "4.4ft @ 10s \u2014 small and forgiving. Good for practicing pop-ups."
+      "note": "3.4ft @ 9s \u2014 small and forgiving. Good for practicing pop-ups."
     },
     "swell_dir": "SSE",
-    "swell_dir_deg": 150,
-    "swell_ft": 5.4,
+    "swell_dir_deg": 153,
+    "swell_ft": 4.5,
     "tier": "groundswell",
-    "wind_dir": "W",
-    "wind_dir_deg": 265,
-    "wind_speed_kt": 12.2
+    "wind_dir": "WSW",
+    "wind_dir_deg": 258,
+    "wind_speed_kt": 12.6
   },
   "spot": {
     "lat": 40.586,
