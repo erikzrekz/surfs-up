@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\u2600\ufe0f",
-    "label": "Daylight",
-    "note": "Sunset 4:21 PM",
-    "status": "day",
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 12h16 (7:10 AM)",
+    "status": "night",
     "sunrise_local": "7:10 AM",
     "sunset_local": "4:21 PM"
   },
-  "fetched_at": "2026-12-27T20:02:42.907383+00:00",
+  "fetched_at": "2026-12-27T23:53:54.740032+00:00",
   "forecast": {
     "all_windows_120h": [],
     "lat": 41.5,
@@ -17,11 +17,11 @@
   "now": {
     "face_ft": 0.9,
     "is_good": false,
-    "model_hour_utc": "2026-12-27T20:00:00+00:00",
-    "period_s": 6.1,
+    "model_hour_utc": "2026-12-27T23:00:00+00:00",
+    "period_s": 6.0,
     "reasons": [
       "WVHT 1.8 < 3.0ft",
-      "DPD 6.1 < 7.0s"
+      "DPD 6.05 < 7.0s"
     ],
     "skill": {
       "emoji": "\ud83e\udd71",
@@ -30,12 +30,12 @@
       "note": "~0.9ft face. Nothing to ride. Coffee instead."
     },
     "swell_dir": "S",
-    "swell_dir_deg": 170,
+    "swell_dir_deg": 169,
     "swell_ft": 1.8,
     "tier": null,
-    "wind_dir": "S",
-    "wind_dir_deg": 190,
-    "wind_speed_kt": 1.8
+    "wind_dir": "E",
+    "wind_dir_deg": 79,
+    "wind_speed_kt": 4.2
   },
   "spot": {
     "lat": 41.4824,
