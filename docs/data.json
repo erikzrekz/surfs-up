@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\u2600\ufe0f",
-    "label": "Daylight",
-    "note": "Sunset 4:25 PM",
-    "status": "day",
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 13h18 (7:11 AM)",
+    "status": "night",
     "sunrise_local": "7:11 AM",
     "sunset_local": "4:25 PM"
   },
-  "fetched_at": "2026-12-30T17:19:22.713992+00:00",
+  "fetched_at": "2026-12-30T22:52:44.780644+00:00",
   "forecast": {
     "all_windows_72h": [
       {
@@ -18,7 +18,7 @@
         "peak_face_ft": 2.0,
         "peak_period_s": 8.1,
         "peak_swell_ft": 3.0,
-        "peak_wind_kt": 18.2,
+        "peak_wind_kt": 20.7,
         "score": 22.36,
         "start_local": "2026-12-30T16:00:00-05:00",
         "start_utc": "2026-12-30T21:00:00+00:00",
@@ -36,7 +36,7 @@
       "peak_face_ft": 2.0,
       "peak_period_s": 8.1,
       "peak_swell_ft": 3.0,
-      "peak_wind_kt": 18.2,
+      "peak_wind_kt": 20.7,
       "score": 22.36,
       "start_local": "2026-12-30T16:00:00-05:00",
       "start_utc": "2026-12-30T21:00:00+00:00",
@@ -46,29 +46,27 @@
   },
   "nowcast": {
     "apd_s": 5.0,
-    "dpd_s": 5.0,
-    "face_ft": 2.5,
-    "is_good": false,
-    "observed_at": "2026-12-30T17:00:59+00:00",
-    "reasons": [
-      "DPD 5.0 < 7.0s"
-    ],
+    "dpd_s": 10.0,
+    "face_ft": 4.7,
+    "is_good": true,
+    "observed_at": "2026-12-30T22:50:53+00:00",
+    "reasons": [],
     "skill": {
-      "emoji": "\ud83d\ude24",
-      "label": "You're gonna get worked",
-      "level": "worked",
-      "note": "2.5ft @ 5s \u2014 short-period windswell. Expect a beating on the paddle-out."
+      "emoji": "\ud83d\udca8",
+      "label": "Blown out",
+      "level": "marginal",
+      "note": "Wind 21kt \u2014 surface will be choppy. Small and messy."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
-    "swell_dir": "NW",
-    "swell_dir_deg": 312.0,
-    "tier": null,
-    "wind_dir": "NW",
-    "wind_dir_deg": 306,
+    "swell_dir": "SE",
+    "swell_dir_deg": 145.0,
+    "tier": "groundswell",
+    "wind_dir": "WNW",
+    "wind_dir_deg": 293,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 22.3,
+    "wind_speed_kt": 20.7,
     "wvht_ft": 5.6
   },
   "thresholds": {
