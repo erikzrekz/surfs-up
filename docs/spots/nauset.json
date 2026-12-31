@@ -2,54 +2,38 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 13h14 (7:07 AM)",
+    "note": "Sunrise in 8h41 (7:07 AM)",
     "status": "night",
     "sunrise_local": "7:06 AM",
     "sunset_local": "4:17 PM"
   },
-  "fetched_at": "2026-12-30T22:52:44.780644+00:00",
+  "fetched_at": "2026-12-31T03:26:10.890960+00:00",
   "forecast": {
-    "all_windows_120h": [
-      {
-        "duration_h": 11,
-        "end_local": "2026-12-30T17:00:00-05:00",
-        "end_utc": "2026-12-30T22:00:00+00:00",
-        "id": "5cfb3e75f041",
-        "peak_face_ft": 2.5,
-        "peak_period_s": 8.4,
-        "peak_swell_ft": 3.6,
-        "peak_wind_kt": 13.0,
-        "score": 101.64,
-        "start_local": "2026-12-30T06:00:00-05:00",
-        "start_utc": "2026-12-30T11:00:00+00:00",
-        "tier": "groundswell",
-        "wind_dir": "WNW"
-      }
-    ],
+    "all_windows_120h": [],
     "lat": 41.75,
     "lon": -69.916664,
     "next_window": null
   },
   "now": {
-    "face_ft": 1.9,
+    "face_ft": 1.4,
     "is_good": false,
-    "model_hour_utc": "2026-12-30T22:00:00+00:00",
-    "period_s": 8.3,
+    "model_hour_utc": "2026-12-31T03:00:00+00:00",
+    "period_s": 8.6,
     "reasons": [
-      "WVHT 2.7 < 3.0ft"
+      "WVHT 1.9 < 3.0ft"
     ],
     "skill": {
       "emoji": "\ud83c\udf0a",
       "label": "Mushy fun",
       "level": "marginal",
-      "note": "1.9ft @ 8s \u2014 small and forgiving. Good for practicing pop-ups."
+      "note": "1.4ft @ 9s \u2014 small and forgiving. Good for practicing pop-ups."
     },
-    "swell_dir": "ESE",
-    "swell_dir_deg": 107,
-    "swell_ft": 2.7,
+    "swell_dir": "E",
+    "swell_dir_deg": 99,
+    "swell_ft": 1.9,
     "tier": null,
-    "wind_dir": "WNW",
-    "wind_dir_deg": 283,
+    "wind_dir": "NW",
+    "wind_dir_deg": 305,
     "wind_speed_kt": 12.1
   },
   "spot": {
