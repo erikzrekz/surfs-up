@@ -2,12 +2,12 @@
   "daylight": {
     "emoji": "\ud83c\udf19",
     "label": "Dark",
-    "note": "Sunrise in 12h06 (7:11 AM)",
+    "note": "Sunrise in 5h17 (7:11 AM)",
     "status": "night",
     "sunrise_local": "7:11 AM",
-    "sunset_local": "4:26 PM"
+    "sunset_local": "4:27 PM"
   },
-  "fetched_at": "2027-01-01T00:05:04.111098+00:00",
+  "fetched_at": "2027-01-01T06:54:21.620918+00:00",
   "forecast": {
     "all_windows_72h": [
       {
@@ -18,7 +18,7 @@
         "peak_face_ft": 2.9,
         "peak_period_s": 8.3,
         "peak_swell_ft": 4.2,
-        "peak_wind_kt": 12.7,
+        "peak_wind_kt": 16.0,
         "score": 63.74,
         "start_local": "2027-01-03T13:00:00-05:00",
         "start_utc": "2027-01-03T18:00:00+00:00",
@@ -33,12 +33,12 @@
         "peak_face_ft": 3.3,
         "peak_period_s": 8.8,
         "peak_swell_ft": 4.5,
-        "peak_wind_kt": 10.6,
+        "peak_wind_kt": 11.3,
         "score": 154.7,
         "start_local": "2027-01-04T06:00:00-05:00",
         "start_utc": "2027-01-04T11:00:00+00:00",
         "tier": "groundswell",
-        "wind_dir": "NNE"
+        "wind_dir": "NE"
       },
       {
         "duration_h": 10,
@@ -48,7 +48,7 @@
         "peak_face_ft": 2.2,
         "peak_period_s": 8.4,
         "peak_swell_ft": 3.1,
-        "peak_wind_kt": 8.8,
+        "peak_wind_kt": 7.2,
         "score": 79.43,
         "start_local": "2027-01-05T06:00:00-05:00",
         "start_utc": "2027-01-05T11:00:00+00:00",
@@ -66,7 +66,7 @@
       "peak_face_ft": 2.9,
       "peak_period_s": 8.3,
       "peak_swell_ft": 4.2,
-      "peak_wind_kt": 12.7,
+      "peak_wind_kt": 16.0,
       "score": 63.74,
       "start_local": "2027-01-03T13:00:00-05:00",
       "start_utc": "2027-01-03T18:00:00+00:00",
@@ -75,31 +75,29 @@
     }
   },
   "nowcast": {
-    "apd_s": null,
-    "dpd_s": 10.0,
-    "face_ft": 2.2,
-    "is_good": false,
-    "observed_at": "2026-12-31T23:45:47+00:00",
-    "reasons": [
-      "WVHT 2.6 < 3.0ft"
-    ],
+    "apd_s": 4.7,
+    "dpd_s": 13.0,
+    "face_ft": 3.6,
+    "is_good": true,
+    "observed_at": "2027-01-01T06:50:23+00:00",
+    "reasons": [],
     "skill": {
-      "emoji": "\ud83c\udf0a",
-      "label": "Mushy fun",
+      "emoji": "\ud83d\udca8",
+      "label": "Blown out",
       "level": "marginal",
-      "note": "2.2ft @ 10s \u2014 small and forgiving. Good for practicing pop-ups."
+      "note": "Wind 16kt \u2014 surface will be choppy. Small and messy."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
-    "swell_dir": null,
-    "swell_dir_deg": null,
-    "tier": null,
-    "wind_dir": "NNW",
-    "wind_dir_deg": 331,
+    "swell_dir": "SE",
+    "swell_dir_deg": 133.0,
+    "tier": "groundswell",
+    "wind_dir": "N",
+    "wind_dir_deg": 8,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 12.4,
-    "wvht_ft": 2.6
+    "wind_speed_kt": 15.7,
+    "wvht_ft": 3.6
   },
   "thresholds": {
     "clean_dpd_s": 5.0,
