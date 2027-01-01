@@ -1,13 +1,13 @@
 {
   "daylight": {
-    "emoji": "\u2600\ufe0f",
-    "label": "Daylight",
-    "note": "Sunset 4:27 PM",
-    "status": "day",
+    "emoji": "\ud83c\udf19",
+    "label": "Dark",
+    "note": "Sunrise in 14h21 (7:11 AM)",
+    "status": "night",
     "sunrise_local": "7:11 AM",
     "sunset_local": "4:27 PM"
   },
-  "fetched_at": "2027-01-01T15:38:03.806466+00:00",
+  "fetched_at": "2027-01-01T21:49:44.274788+00:00",
   "forecast": {
     "all_windows_72h": [
       {
@@ -18,7 +18,7 @@
         "peak_face_ft": 2.8,
         "peak_period_s": 8.1,
         "peak_swell_ft": 4.1,
-        "peak_wind_kt": 16.8,
+        "peak_wind_kt": 15.8,
         "score": 40.57,
         "start_local": "2027-01-03T15:00:00-05:00",
         "start_utc": "2027-01-03T20:00:00+00:00",
@@ -33,7 +33,7 @@
         "peak_face_ft": 3.8,
         "peak_period_s": 8.4,
         "peak_swell_ft": 5.4,
-        "peak_wind_kt": 11.4,
+        "peak_wind_kt": 12.5,
         "score": 180.15,
         "start_local": "2027-01-04T06:00:00-05:00",
         "start_utc": "2027-01-04T11:00:00+00:00",
@@ -48,12 +48,12 @@
         "peak_face_ft": 2.2,
         "peak_period_s": 7.5,
         "peak_swell_ft": 3.5,
-        "peak_wind_kt": 3.4,
+        "peak_wind_kt": 5.9,
         "score": 48.92,
         "start_local": "2027-01-05T06:00:00-05:00",
         "start_utc": "2027-01-05T11:00:00+00:00",
         "tier": "groundswell",
-        "wind_dir": "W"
+        "wind_dir": "NNE"
       }
     ],
     "lat": 41.25,
@@ -66,7 +66,7 @@
       "peak_face_ft": 2.8,
       "peak_period_s": 8.1,
       "peak_swell_ft": 4.1,
-      "peak_wind_kt": 16.8,
+      "peak_wind_kt": 15.8,
       "score": 40.57,
       "start_local": "2027-01-03T15:00:00-05:00",
       "start_utc": "2027-01-03T20:00:00+00:00",
@@ -75,29 +75,31 @@
     }
   },
   "nowcast": {
-    "apd_s": 6.3,
+    "apd_s": null,
     "dpd_s": 13.0,
-    "face_ft": 3.3,
-    "is_good": true,
-    "observed_at": "2027-01-01T15:15:21+00:00",
-    "reasons": [],
+    "face_ft": 2.6,
+    "is_good": false,
+    "observed_at": "2027-01-01T21:45:22+00:00",
+    "reasons": [
+      "WVHT 2.6 < 3.0ft"
+    ],
     "skill": {
       "emoji": "\ud83e\udd19",
       "label": "This is your wave",
       "level": "manageable",
-      "note": "3.3ft @ 13s, wind 9kt. Clean enough, sized right \u2014 go."
+      "note": "2.6ft @ 13s, wind 2kt. Clean enough, sized right \u2014 go."
     },
     "source_url": "https://www.ndbc.noaa.gov/data/latest_obs/44097.rss",
     "stale": false,
     "station": 44097,
-    "swell_dir": "SE",
-    "swell_dir_deg": 129.0,
-    "tier": "groundswell",
+    "swell_dir": null,
+    "swell_dir_deg": null,
+    "tier": null,
     "wind_dir": "NNE",
-    "wind_dir_deg": 14,
+    "wind_dir_deg": 27,
     "wind_source": "open-meteo",
-    "wind_speed_kt": 8.7,
-    "wvht_ft": 3.3
+    "wind_speed_kt": 2.0,
+    "wvht_ft": 2.6
   },
   "thresholds": {
     "clean_dpd_s": 5.0,
